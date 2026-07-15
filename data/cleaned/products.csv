@@ -1,0 +1,2001 @@
+product_id,product_name,category,sub_category,brand,cost_price,selling_price
+1,Nestlé Pantry,Grocery,Pantry,Nestlé,91.6,135.03
+2,Cuisinart Coffee Makers,Home & Kitchen,Coffee Makers,Cuisinart,149.71,240.94
+3,General Mills Pantry,Grocery,Pantry,General Mills,321.87,496.68
+4,IKEA Cookware,Home & Kitchen,Cookware,IKEA,13.46,17.89
+5,Under Armour Cycling,Sports,Cycling,Under Armour,239.28,433.94
+6,Under Armour Cycling,Sports,Cycling,Under Armour,152.7,250.74
+7,Maybelline Skincare,Beauty,Skincare,Maybelline,446.04,674.23
+8,Apple Laptops,Electronics,Laptops,Apple,136.0,174.39
+9,Nestlé Pantry,Grocery,Pantry,Nestlé,379.31,652.73
+10,Adidas Jackets,Apparel,Jackets,Adidas,384.98,699.11
+11,Puma Jeans,Apparel,Jeans,Puma,60.25,83.31
+12,Nestlé Organic,Grocery,Organic,Nestlé,406.3,730.67
+13,Kellogg's Beverages,Grocery,Beverages,Kellogg's,269.42,431.37
+14,McGraw-Hill Business,Books,Business,McGraw-Hill,78.62,138.44
+15,Philips Cookware,Home & Kitchen,Cookware,Philips,153.64,288.88
+16,Cuisinart Blenders,Home & Kitchen,Blenders,Cuisinart,111.22,199.15
+17,Dell Smartwatches,Electronics,Smartwatches,Dell,197.22,367.34
+18,Zara Jackets,Apparel,Jackets,Zara,408.34,616.77
+19,Dell Headphones,Electronics,Headphones,Dell,244.01,444.48
+20,Puma Sneakers,Apparel,Sneakers,Puma,116.73,216.87
+21,General Mills Pantry,Grocery,Pantry,General Mills,52.42,83.45
+22,HarperCollins Business,Books,Business,HarperCollins,342.9,573.87
+23,The North Face Fitness Gear,Sports,Fitness Gear,The North Face,117.58,218.77
+24,Kellogg's Organic,Grocery,Organic,Kellogg's,322.18,469.32
+25,Levi's Jeans,Apparel,Jeans,Levi's,299.93,436.47
+26,IKEA Office Chairs,Furniture,Office Chairs,IKEA,30.91,48.49
+27,L'Oréal Perfume,Beauty,Perfume,L'Oréal,227.38,427.69
+28,Dell Smartphones,Electronics,Smartphones,Dell,46.08,74.84
+29,Cuisinart Blenders,Home & Kitchen,Blenders,Cuisinart,315.19,564.71
+30,Zara Jeans,Apparel,Jeans,Zara,222.05,307.87
+31,Sony Smartphones,Electronics,Smartphones,Sony,331.44,588.88
+32,Reebok Camping,Sports,Camping,Reebok,134.68,221.66
+33,Reebok Yoga,Sports,Yoga,Reebok,19.35,33.62
+34,Home Depot Tables,Furniture,Tables,Home Depot,147.32,190.44
+35,Dell Smartwatches,Electronics,Smartwatches,Dell,150.04,263.37
+36,Nike Sneakers,Apparel,Sneakers,Nike,440.04,746.85
+37,Oxford Fiction,Books,Fiction,Oxford,315.22,590.93
+38,Philips Cookware,Home & Kitchen,Cookware,Philips,126.45,189.59
+39,Under Armour Fitness Gear,Sports,Fitness Gear,Under Armour,254.79,377.12
+40,Sony Headphones,Electronics,Headphones,Sony,248.72,323.68
+41,Levi's Jackets,Apparel,Jackets,Levi's,123.17,211.47
+42,Home Depot Storage,Furniture,Storage,Home Depot,274.21,363.61
+43,Herman Miller Office Chairs,Furniture,Office Chairs,Herman Miller,371.0,464.4
+44,Columbia Fitness Gear,Sports,Fitness Gear,Columbia,402.38,712.52
+45,The North Face Camping,Sports,Camping,The North Face,59.82,85.52
+46,HP Smartphones,Electronics,Smartphones,HP,416.02,712.52
+47,Philips Coffee Makers,Home & Kitchen,Coffee Makers,Philips,363.49,460.06
+48,Nivea Makeup,Beauty,Makeup,Nivea,347.87,608.31
+49,HP Smartphones,Electronics,Smartphones,HP,172.31,307.31
+50,IKEA Storage,Furniture,Storage,IKEA,299.75,478.77
+51,Dell Smartphones,Electronics,Smartphones,Dell,150.19,247.1
+52,Oxford Fiction,Books,Fiction,Oxford,132.86,203.84
+53,Maybelline Perfume,Beauty,Perfume,Maybelline,159.41,242.52
+54,Maybelline Skincare,Beauty,Skincare,Maybelline,275.37,428.06
+55,Under Armour Fitness Gear,Sports,Fitness Gear,Under Armour,344.84,619.43
+56,General Mills Snacks,Grocery,Snacks,General Mills,446.64,570.66
+57,Philips Blenders,Home & Kitchen,Blenders,Philips,272.97,450.36
+58,Under Armour Cycling,Sports,Cycling,Under Armour,48.61,82.27
+59,IKEA Lighting,Home & Kitchen,Lighting,IKEA,52.31,76.79
+60,Under Armour Camping,Sports,Camping,Under Armour,159.57,282.47
+61,L'Oréal Perfume,Beauty,Perfume,L'Oréal,57.26,96.0
+62,Dell Headphones,Electronics,Headphones,Dell,361.03,609.04
+63,Philips Coffee Makers,Home & Kitchen,Coffee Makers,Philips,146.58,240.45
+64,General Mills Snacks,Grocery,Snacks,General Mills,219.01,312.57
+65,Reebok Camping,Sports,Camping,Reebok,329.07,616.37
+66,Samsung Smartphones,Electronics,Smartphones,Samsung,43.33,75.31
+67,Under Armour Yoga,Sports,Yoga,Under Armour,371.71,602.91
+68,Nivea Haircare,Beauty,Haircare,Nivea,395.37,619.09
+69,Home Depot Beds,Furniture,Beds,Home Depot,393.77,538.23
+70,Penguin Business,Books,Business,Penguin,168.58,317.7
+71,Philips Lighting,Home & Kitchen,Lighting,Philips,335.02,484.37
+72,IKEA Cookware,Home & Kitchen,Cookware,IKEA,367.33,675.77
+73,Dell Smartphones,Electronics,Smartphones,Dell,236.49,303.06
+74,Samsung Smartwatches,Electronics,Smartwatches,Samsung,26.36,39.73
+75,Ashley Office Chairs,Furniture,Office Chairs,Ashley,27.46,47.37
+76,Puma Sneakers,Apparel,Sneakers,Puma,378.14,626.01
+77,Adidas T-Shirts,Apparel,T-Shirts,Adidas,267.3,437.05
+78,Cuisinart Blenders,Home & Kitchen,Blenders,Cuisinart,290.48,390.13
+79,Hamilton Beach Blenders,Home & Kitchen,Blenders,Hamilton Beach,157.82,267.91
+80,General Mills Organic,Grocery,Organic,General Mills,315.68,469.84
+81,Levi's Jeans,Apparel,Jeans,Levi's,26.41,43.71
+82,Home Depot Office Chairs,Furniture,Office Chairs,Home Depot,389.46,604.15
+83,Coca-Cola Organic,Grocery,Organic,Coca-Cola,121.94,174.09
+84,Hamilton Beach Blenders,Home & Kitchen,Blenders,Hamilton Beach,134.34,216.55
+85,The North Face Camping,Sports,Camping,The North Face,107.51,140.72
+86,HP Laptops,Electronics,Laptops,HP,271.1,400.17
+87,McGraw-Hill Self Help,Books,Self Help,McGraw-Hill,399.75,719.32
+88,Oxford Business,Books,Business,Oxford,77.35,105.13
+89,Penguin Self Help,Books,Self Help,Penguin,226.05,355.3
+90,Oxford Business,Books,Business,Oxford,13.34,25.08
+91,Herman Miller Office Chairs,Furniture,Office Chairs,Herman Miller,379.44,550.66
+92,Herman Miller Office Chairs,Furniture,Office Chairs,Herman Miller,12.63,19.47
+93,IKEA Lighting,Home & Kitchen,Lighting,IKEA,15.09,20.79
+94,Zara Jackets,Apparel,Jackets,Zara,169.4,219.57
+95,L'Oréal Skincare,Beauty,Skincare,L'Oréal,203.02,343.43
+96,Levi's Sneakers,Apparel,Sneakers,Levi's,365.56,532.04
+97,HP Headphones,Electronics,Headphones,HP,202.5,261.26
+98,Hamilton Beach Coffee Makers,Home & Kitchen,Coffee Makers,Hamilton Beach,141.58,196.23
+99,Oxford Technology,Books,Technology,Oxford,258.69,332.88
+100,Ashley Storage,Furniture,Storage,Ashley,102.5,173.43
+101,Penguin Business,Books,Business,Penguin,149.14,231.04
+102,Levi's Sneakers,Apparel,Sneakers,Levi's,434.28,807.27
+103,Herman Miller Tables,Furniture,Tables,Herman Miller,153.9,280.92
+104,The Body Shop Perfume,Beauty,Perfume,The Body Shop,323.36,508.22
+105,Kellogg's Pantry,Grocery,Pantry,Kellogg's,173.42,269.61
+106,IKEA Coffee Makers,Home & Kitchen,Coffee Makers,IKEA,382.62,677.56
+107,Adidas Jackets,Apparel,Jackets,Adidas,386.15,684.92
+108,Adidas Jeans,Apparel,Jeans,Adidas,19.29,28.62
+109,Nestlé Beverages,Grocery,Beverages,Nestlé,91.83,163.58
+110,Nestlé Beverages,Grocery,Beverages,Nestlé,100.97,191.73
+111,Ashley Storage,Furniture,Storage,Ashley,25.64,46.53
+112,Cuisinart Cookware,Home & Kitchen,Cookware,Cuisinart,345.28,614.62
+113,Nestlé Pantry,Grocery,Pantry,Nestlé,122.16,187.58
+114,Maybelline Perfume,Beauty,Perfume,Maybelline,326.65,592.5
+115,Cuisinart Blenders,Home & Kitchen,Blenders,Cuisinart,113.33,155.1
+116,Nike Jackets,Apparel,Jackets,Nike,36.84,60.82
+117,The Body Shop Perfume,Beauty,Perfume,The Body Shop,137.65,191.07
+118,Under Armour Yoga,Sports,Yoga,Under Armour,275.26,438.06
+119,Sony Smartwatches,Electronics,Smartwatches,Sony,370.39,670.52
+120,McGraw-Hill Technology,Books,Technology,McGraw-Hill,64.06,96.27
+121,General Mills Organic,Grocery,Organic,General Mills,259.23,426.71
+122,Zara Jeans,Apparel,Jeans,Zara,432.05,574.97
+123,Sony Smartwatches,Electronics,Smartwatches,Sony,443.23,615.53
+124,IKEA Coffee Makers,Home & Kitchen,Coffee Makers,IKEA,446.86,769.07
+125,IKEA Coffee Makers,Home & Kitchen,Coffee Makers,IKEA,206.63,320.99
+126,Nivea Skincare,Beauty,Skincare,Nivea,399.92,631.49
+127,Dell Smartwatches,Electronics,Smartwatches,Dell,418.43,721.61
+128,Apple Smartwatches,Electronics,Smartwatches,Apple,99.64,147.96
+129,L'Oréal Makeup,Beauty,Makeup,L'Oréal,156.1,226.9
+130,The North Face Cycling,Sports,Cycling,The North Face,45.49,81.23
+131,Kellogg's Organic,Grocery,Organic,Kellogg's,66.47,104.52
+132,Dell Smartwatches,Electronics,Smartwatches,Dell,353.42,526.04
+133,IKEA Lighting,Home & Kitchen,Lighting,IKEA,193.75,288.94
+134,Samsung Smartwatches,Electronics,Smartwatches,Samsung,14.1,17.99
+135,Ashley Tables,Furniture,Tables,Ashley,288.36,509.25
+136,Herman Miller Storage,Furniture,Storage,Herman Miller,330.19,473.42
+137,Coca-Cola Organic,Grocery,Organic,Coca-Cola,271.0,452.49
+138,Maybelline Skincare,Beauty,Skincare,Maybelline,441.58,752.6
+139,Kellogg's Organic,Grocery,Organic,Kellogg's,121.9,224.79
+140,Ashley Office Chairs,Furniture,Office Chairs,Ashley,367.73,463.06
+141,Columbia Cycling,Sports,Cycling,Columbia,372.01,652.43
+142,Home Depot Storage,Furniture,Storage,Home Depot,64.38,111.66
+143,Under Armour Yoga,Sports,Yoga,Under Armour,65.8,88.96
+144,Puma T-Shirts,Apparel,T-Shirts,Puma,280.24,452.74
+145,McGraw-Hill Self Help,Books,Self Help,McGraw-Hill,15.2,25.91
+146,IKEA Lighting,Home & Kitchen,Lighting,IKEA,335.66,635.07
+147,Cuisinart Coffee Makers,Home & Kitchen,Coffee Makers,Cuisinart,368.95,694.33
+148,The North Face Yoga,Sports,Yoga,The North Face,84.3,154.12
+149,IKEA Cookware,Home & Kitchen,Cookware,IKEA,324.09,562.37
+150,Nestlé Snacks,Grocery,Snacks,Nestlé,409.78,546.52
+151,Kellogg's Pantry,Grocery,Pantry,Kellogg's,153.78,246.87
+152,Reebok Fitness Gear,Sports,Fitness Gear,Reebok,238.79,358.15
+153,Puma Jeans,Apparel,Jeans,Puma,262.39,391.11
+154,The North Face Yoga,Sports,Yoga,The North Face,181.01,314.86
+155,Oxford Business,Books,Business,Oxford,283.6,459.09
+156,Home Depot Tables,Furniture,Tables,Home Depot,437.21,789.87
+157,Nestlé Beverages,Grocery,Beverages,Nestlé,182.58,242.39
+158,Dell Smartphones,Electronics,Smartphones,Dell,44.98,67.94
+159,Dell Laptops,Electronics,Laptops,Dell,150.61,276.45
+160,Coca-Cola Pantry,Grocery,Pantry,Coca-Cola,154.1,259.29
+161,Ashley Storage,Furniture,Storage,Ashley,340.21,504.53
+162,Kellogg's Organic,Grocery,Organic,Kellogg's,446.11,607.56
+163,Coca-Cola Pantry,Grocery,Pantry,Coca-Cola,10.53,13.52
+164,General Mills Organic,Grocery,Organic,General Mills,365.29,659.82
+165,The North Face Fitness Gear,Sports,Fitness Gear,The North Face,39.51,59.21
+166,Under Armour Camping,Sports,Camping,Under Armour,76.03,139.11
+167,Under Armour Camping,Sports,Camping,Under Armour,348.27,568.61
+168,Kellogg's Organic,Grocery,Organic,Kellogg's,71.52,128.82
+169,Nivea Perfume,Beauty,Perfume,Nivea,411.17,780.72
+170,Sony Smartphones,Electronics,Smartphones,Sony,370.7,672.35
+171,Nike Sneakers,Apparel,Sneakers,Nike,431.58,653.99
+172,Sony Headphones,Electronics,Headphones,Sony,76.02,105.51
+173,Home Depot Office Chairs,Furniture,Office Chairs,Home Depot,27.99,47.61
+174,Apple Smartphones,Electronics,Smartphones,Apple,442.54,776.64
+175,Columbia Fitness Gear,Sports,Fitness Gear,Columbia,126.95,206.41
+176,Herman Miller Office Chairs,Furniture,Office Chairs,Herman Miller,271.6,492.74
+177,Coca-Cola Beverages,Grocery,Beverages,Coca-Cola,156.79,211.57
+178,Columbia Fitness Gear,Sports,Fitness Gear,Columbia,168.26,276.97
+179,Sony Headphones,Electronics,Headphones,Sony,412.15,639.5
+180,Oxford Business,Books,Business,Oxford,140.23,221.72
+181,Dell Headphones,Electronics,Headphones,Dell,290.98,544.04
+182,The North Face Fitness Gear,Sports,Fitness Gear,The North Face,266.34,441.63
+183,Dell Smartphones,Electronics,Smartphones,Dell,8.48,14.55
+184,Columbia Camping,Sports,Camping,Columbia,295.6,524.89
+185,Apple Smartphones,Electronics,Smartphones,Apple,164.37,262.14
+186,Hamilton Beach Cookware,Home & Kitchen,Cookware,Hamilton Beach,277.85,504.62
+187,Coca-Cola Beverages,Grocery,Beverages,Coca-Cola,75.88,106.06
+188,General Mills Pantry,Grocery,Pantry,General Mills,134.28,205.97
+189,Penguin Technology,Books,Technology,Penguin,298.09,385.53
+190,Home Depot Storage,Furniture,Storage,Home Depot,97.05,152.91
+191,IKEA Cookware,Home & Kitchen,Cookware,IKEA,315.78,560.16
+192,Reebok Fitness Gear,Sports,Fitness Gear,Reebok,78.35,130.87
+193,Nivea Perfume,Beauty,Perfume,Nivea,21.76,36.29
+194,Home Depot Storage,Furniture,Storage,Home Depot,210.99,378.75
+195,Under Armour Cycling,Sports,Cycling,Under Armour,383.39,589.75
+196,Dell Smartwatches,Electronics,Smartwatches,Dell,88.35,144.34
+197,Nike Jackets,Apparel,Jackets,Nike,441.92,704.54
+198,Zara Sneakers,Apparel,Sneakers,Zara,229.29,330.56
+199,Hamilton Beach Lighting,Home & Kitchen,Lighting,Hamilton Beach,371.19,599.85
+200,Herman Miller Office Chairs,Furniture,Office Chairs,Herman Miller,418.11,586.66
+201,Nestlé Beverages,Grocery,Beverages,Nestlé,296.96,394.18
+202,Samsung Smartphones,Electronics,Smartphones,Samsung,108.78,184.01
+203,Dell Laptops,Electronics,Laptops,Dell,147.83,210.99
+204,Coca-Cola Snacks,Grocery,Snacks,Coca-Cola,365.98,691.66
+205,Penguin Technology,Books,Technology,Penguin,285.19,439.01
+206,Coca-Cola Organic,Grocery,Organic,Coca-Cola,97.52,155.17
+207,Samsung Smartwatches,Electronics,Smartwatches,Samsung,212.54,274.84
+208,Levi's Jackets,Apparel,Jackets,Levi's,274.32,442.36
+209,Reebok Camping,Sports,Camping,Reebok,82.1,146.75
+210,Nivea Haircare,Beauty,Haircare,Nivea,189.67,301.83
+211,IKEA Blenders,Home & Kitchen,Blenders,IKEA,184.18,248.29
+212,Home Depot Office Chairs,Furniture,Office Chairs,Home Depot,58.62,97.34
+213,Apple Headphones,Electronics,Headphones,Apple,249.85,443.42
+214,Zara Jeans,Apparel,Jeans,Zara,293.99,470.68
+215,Home Depot Office Chairs,Furniture,Office Chairs,Home Depot,368.44,466.91
+216,General Mills Snacks,Grocery,Snacks,General Mills,179.51,313.12
+217,Apple Laptops,Electronics,Laptops,Apple,208.97,279.14
+218,Nestlé Beverages,Grocery,Beverages,Nestlé,179.33,294.88
+219,The Body Shop Perfume,Beauty,Perfume,The Body Shop,408.14,645.84
+220,Herman Miller Storage,Furniture,Storage,Herman Miller,415.22,584.5
+221,Oxford Fiction,Books,Fiction,Oxford,224.95,348.48
+222,Home Depot Tables,Furniture,Tables,Home Depot,157.54,267.63
+223,Dell Smartwatches,Electronics,Smartwatches,Dell,112.37,147.88
+224,Philips Coffee Makers,Home & Kitchen,Coffee Makers,Philips,150.72,221.73
+225,Dell Headphones,Electronics,Headphones,Dell,306.84,390.08
+226,IKEA Blenders,Home & Kitchen,Blenders,IKEA,281.1,474.8
+227,The Body Shop Haircare,Beauty,Haircare,The Body Shop,124.43,180.71
+228,L'Oréal Skincare,Beauty,Skincare,L'Oréal,145.62,211.23
+229,Kellogg's Snacks,Grocery,Snacks,Kellogg's,340.62,633.05
+230,HarperCollins Fiction,Books,Fiction,HarperCollins,185.06,350.47
+231,Levi's Jackets,Apparel,Jackets,Levi's,370.06,649.34
+232,Zara T-Shirts,Apparel,T-Shirts,Zara,290.38,528.76
+233,Kellogg's Pantry,Grocery,Pantry,Kellogg's,394.18,529.14
+234,The North Face Camping,Sports,Camping,The North Face,196.45,282.84
+235,Ashley Beds,Furniture,Beds,Ashley,18.93,33.03
+236,Nivea Makeup,Beauty,Makeup,Nivea,429.57,764.36
+237,Adidas Sneakers,Apparel,Sneakers,Adidas,422.43,696.4
+238,General Mills Beverages,Grocery,Beverages,General Mills,231.67,320.96
+239,Zara Jackets,Apparel,Jackets,Zara,425.65,633.34
+240,IKEA Coffee Makers,Home & Kitchen,Coffee Makers,IKEA,111.22,175.83
+241,Maybelline Skincare,Beauty,Skincare,Maybelline,257.7,336.99
+242,HarperCollins Technology,Books,Technology,HarperCollins,448.2,626.31
+243,Philips Cookware,Home & Kitchen,Cookware,Philips,174.15,330.05
+244,McGraw-Hill Fiction,Books,Fiction,McGraw-Hill,285.06,403.44
+245,Nivea Makeup,Beauty,Makeup,Nivea,18.59,28.88
+246,The Body Shop Haircare,Beauty,Haircare,The Body Shop,359.26,646.76
+247,Columbia Yoga,Sports,Yoga,Columbia,329.4,485.7
+248,Penguin Technology,Books,Technology,Penguin,415.34,650.67
+249,Nike Sneakers,Apparel,Sneakers,Nike,203.34,298.67
+250,Philips Coffee Makers,Home & Kitchen,Coffee Makers,Philips,235.02,308.14
+251,Nike Jackets,Apparel,Jackets,Nike,108.74,189.87
+252,Reebok Yoga,Sports,Yoga,Reebok,316.98,408.29
+253,Reebok Cycling,Sports,Cycling,Reebok,366.4,526.54
+254,IKEA Coffee Makers,Home & Kitchen,Coffee Makers,IKEA,135.57,225.59
+255,L'Oréal Perfume,Beauty,Perfume,L'Oréal,366.86,559.86
+256,Oxford Fiction,Books,Fiction,Oxford,320.53,439.66
+257,Nivea Makeup,Beauty,Makeup,Nivea,207.97,276.61
+258,Herman Miller Beds,Furniture,Beds,Herman Miller,200.49,260.77
+259,IKEA Cookware,Home & Kitchen,Cookware,IKEA,412.55,590.2
+260,Samsung Smartphones,Electronics,Smartphones,Samsung,67.07,114.31
+261,L'Oréal Haircare,Beauty,Haircare,L'Oréal,39.99,75.68
+262,Nestlé Pantry,Grocery,Pantry,Nestlé,401.87,629.87
+263,Dell Laptops,Electronics,Laptops,Dell,390.0,643.22
+264,McGraw-Hill Self Help,Books,Self Help,McGraw-Hill,130.03,196.65
+265,Under Armour Camping,Sports,Camping,Under Armour,280.62,389.31
+266,Oxford Fiction,Books,Fiction,Oxford,142.39,214.59
+267,McGraw-Hill Business,Books,Business,McGraw-Hill,69.93,124.19
+268,HP Laptops,Electronics,Laptops,HP,177.61,278.54
+269,Cuisinart Lighting,Home & Kitchen,Lighting,Cuisinart,37.39,60.94
+270,McGraw-Hill Business,Books,Business,McGraw-Hill,165.36,288.17
+271,IKEA Lighting,Home & Kitchen,Lighting,IKEA,174.03,317.17
+272,Zara Jackets,Apparel,Jackets,Zara,27.88,38.77
+273,HarperCollins Fiction,Books,Fiction,HarperCollins,336.38,493.62
+274,Puma Jeans,Apparel,Jeans,Puma,352.53,652.7
+275,Reebok Yoga,Sports,Yoga,Reebok,70.18,112.06
+276,The Body Shop Skincare,Beauty,Skincare,The Body Shop,215.22,302.77
+277,The Body Shop Skincare,Beauty,Skincare,The Body Shop,416.92,595.94
+278,Levi's Jackets,Apparel,Jackets,Levi's,137.25,245.56
+279,Philips Cookware,Home & Kitchen,Cookware,Philips,58.59,99.77
+280,Coca-Cola Pantry,Grocery,Pantry,Coca-Cola,102.44,136.97
+281,Apple Headphones,Electronics,Headphones,Apple,265.76,381.5
+282,General Mills Pantry,Grocery,Pantry,General Mills,195.82,310.18
+283,HP Headphones,Electronics,Headphones,HP,30.81,40.51
+284,Kellogg's Beverages,Grocery,Beverages,Kellogg's,145.91,237.61
+285,Penguin Fiction,Books,Fiction,Penguin,118.58,181.61
+286,IKEA Tables,Furniture,Tables,IKEA,425.82,536.37
+287,Nike Sneakers,Apparel,Sneakers,Nike,28.04,47.29
+288,McGraw-Hill Business,Books,Business,McGraw-Hill,64.96,113.33
+289,HP Smartwatches,Electronics,Smartwatches,HP,296.05,370.51
+290,Home Depot Tables,Furniture,Tables,Home Depot,416.63,716.17
+291,HarperCollins Technology,Books,Technology,HarperCollins,320.37,441.31
+292,IKEA Office Chairs,Furniture,Office Chairs,IKEA,89.63,115.2
+293,Ashley Storage,Furniture,Storage,Ashley,410.2,517.78
+294,HarperCollins Self Help,Books,Self Help,HarperCollins,135.43,177.7
+295,Under Armour Cycling,Sports,Cycling,Under Armour,186.44,291.27
+296,Nike Jackets,Apparel,Jackets,Nike,121.19,209.66
+297,Philips Blenders,Home & Kitchen,Blenders,Philips,442.53,668.74
+298,Maybelline Perfume,Beauty,Perfume,Maybelline,64.9,117.1
+299,Under Armour Fitness Gear,Sports,Fitness Gear,Under Armour,446.12,624.96
+300,Cuisinart Coffee Makers,Home & Kitchen,Coffee Makers,Cuisinart,28.86,43.16
+301,HP Laptops,Electronics,Laptops,HP,342.82,618.01
+302,Puma Jeans,Apparel,Jeans,Puma,244.11,338.31
+303,Adidas Jeans,Apparel,Jeans,Adidas,291.65,433.49
+304,Home Depot Office Chairs,Furniture,Office Chairs,Home Depot,77.98,134.63
+305,Reebok Camping,Sports,Camping,Reebok,308.24,452.07
+306,Maybelline Haircare,Beauty,Haircare,Maybelline,229.26,331.04
+307,Reebok Yoga,Sports,Yoga,Reebok,358.53,488.54
+308,Home Depot Beds,Furniture,Beds,Home Depot,126.29,219.05
+309,Oxford Self Help,Books,Self Help,Oxford,339.66,565.14
+310,Coca-Cola Beverages,Grocery,Beverages,Coca-Cola,300.55,483.16
+311,Oxford Self Help,Books,Self Help,Oxford,375.03,555.62
+312,Adidas Jackets,Apparel,Jackets,Adidas,448.8,847.42
+313,Ashley Storage,Furniture,Storage,Ashley,256.72,331.97
+314,Nestlé Pantry,Grocery,Pantry,Nestlé,171.42,241.72
+315,Dell Smartwatches,Electronics,Smartwatches,Dell,140.66,200.2
+316,HarperCollins Self Help,Books,Self Help,HarperCollins,186.71,303.97
+317,McGraw-Hill Self Help,Books,Self Help,McGraw-Hill,396.15,695.38
+318,Reebok Yoga,Sports,Yoga,Reebok,326.1,548.99
+319,Oxford Self Help,Books,Self Help,Oxford,64.26,106.8
+320,HarperCollins Self Help,Books,Self Help,HarperCollins,136.02,247.6
+321,Home Depot Beds,Furniture,Beds,Home Depot,139.63,205.28
+322,Levi's Jeans,Apparel,Jeans,Levi's,389.63,663.77
+323,Home Depot Tables,Furniture,Tables,Home Depot,151.2,209.88
+324,The North Face Yoga,Sports,Yoga,The North Face,229.09,350.27
+325,Apple Smartwatches,Electronics,Smartwatches,Apple,181.84,290.94
+326,Columbia Yoga,Sports,Yoga,Columbia,280.23,487.27
+327,Nike Sneakers,Apparel,Sneakers,Nike,164.68,229.89
+328,Levi's T-Shirts,Apparel,T-Shirts,Levi's,404.45,641.02
+329,L'Oréal Makeup,Beauty,Makeup,L'Oréal,20.92,26.46
+330,Maybelline Makeup,Beauty,Makeup,Maybelline,175.76,273.57
+331,Philips Blenders,Home & Kitchen,Blenders,Philips,129.05,212.78
+332,Nestlé Snacks,Grocery,Snacks,Nestlé,178.88,255.59
+333,Maybelline Skincare,Beauty,Skincare,Maybelline,440.81,831.54
+334,Ashley Tables,Furniture,Tables,Ashley,354.08,544.33
+335,Hamilton Beach Cookware,Home & Kitchen,Cookware,Hamilton Beach,378.54,657.38
+336,Hamilton Beach Lighting,Home & Kitchen,Lighting,Hamilton Beach,160.26,242.56
+337,Nivea Skincare,Beauty,Skincare,Nivea,69.3,128.55
+338,Columbia Fitness Gear,Sports,Fitness Gear,Columbia,182.77,296.49
+339,Adidas T-Shirts,Apparel,T-Shirts,Adidas,291.78,497.96
+340,Herman Miller Storage,Furniture,Storage,Herman Miller,47.09,71.41
+341,HP Smartwatches,Electronics,Smartwatches,HP,107.09,156.74
+342,Nike T-Shirts,Apparel,T-Shirts,Nike,430.52,568.21
+343,Penguin Fiction,Books,Fiction,Penguin,185.4,318.33
+344,Under Armour Fitness Gear,Sports,Fitness Gear,Under Armour,94.05,131.72
+345,Reebok Cycling,Sports,Cycling,Reebok,413.6,629.71
+346,Coca-Cola Beverages,Grocery,Beverages,Coca-Cola,243.8,320.66
+347,Apple Headphones,Electronics,Headphones,Apple,329.94,617.24
+348,Home Depot Beds,Furniture,Beds,Home Depot,24.66,46.76
+349,Levi's T-Shirts,Apparel,T-Shirts,Levi's,12.61,18.08
+350,Nike T-Shirts,Apparel,T-Shirts,Nike,383.0,642.1
+351,Cuisinart Blenders,Home & Kitchen,Blenders,Cuisinart,242.1,433.36
+352,IKEA Beds,Furniture,Beds,IKEA,186.66,299.36
+353,HP Laptops,Electronics,Laptops,HP,274.18,386.65
+354,Cuisinart Blenders,Home & Kitchen,Blenders,Cuisinart,121.96,223.43
+355,McGraw-Hill Technology,Books,Technology,McGraw-Hill,400.56,760.13
+356,Maybelline Haircare,Beauty,Haircare,Maybelline,41.01,52.9
+357,General Mills Snacks,Grocery,Snacks,General Mills,378.1,700.73
+358,Zara Jeans,Apparel,Jeans,Zara,176.91,230.32
+359,Kellogg's Snacks,Grocery,Snacks,Kellogg's,357.5,473.83
+360,Hamilton Beach Blenders,Home & Kitchen,Blenders,Hamilton Beach,417.39,743.37
+361,IKEA Cookware,Home & Kitchen,Cookware,IKEA,303.7,380.48
+362,Nike Jackets,Apparel,Jackets,Nike,60.7,109.03
+363,Coca-Cola Organic,Grocery,Organic,Coca-Cola,68.43,107.09
+364,Levi's Jeans,Apparel,Jeans,Levi's,218.59,345.71
+365,Coca-Cola Pantry,Grocery,Pantry,Coca-Cola,388.2,532.57
+366,Zara Jeans,Apparel,Jeans,Zara,356.57,464.18
+367,Kellogg's Organic,Grocery,Organic,Kellogg's,298.67,446.91
+368,Columbia Cycling,Sports,Cycling,Columbia,291.51,386.93
+369,Under Armour Fitness Gear,Sports,Fitness Gear,Under Armour,321.81,419.5
+370,McGraw-Hill Self Help,Books,Self Help,McGraw-Hill,30.72,50.32
+371,Herman Miller Tables,Furniture,Tables,Herman Miller,37.36,60.0
+372,HarperCollins Technology,Books,Technology,HarperCollins,449.27,612.84
+373,Kellogg's Organic,Grocery,Organic,Kellogg's,8.89,14.77
+374,Under Armour Yoga,Sports,Yoga,Under Armour,420.93,653.81
+375,Reebok Camping,Sports,Camping,Reebok,180.57,258.85
+376,L'Oréal Skincare,Beauty,Skincare,L'Oréal,171.21,279.77
+377,Oxford Business,Books,Business,Oxford,161.76,271.95
+378,Ashley Tables,Furniture,Tables,Ashley,168.92,266.58
+379,IKEA Coffee Makers,Home & Kitchen,Coffee Makers,IKEA,290.06,378.87
+380,IKEA Lighting,Home & Kitchen,Lighting,IKEA,66.9,112.04
+381,IKEA Storage,Furniture,Storage,IKEA,122.47,222.66
+382,Kellogg's Snacks,Grocery,Snacks,Kellogg's,44.69,80.82
+383,Columbia Fitness Gear,Sports,Fitness Gear,Columbia,10.25,18.27
+384,Ashley Tables,Furniture,Tables,Ashley,25.91,44.18
+385,Kellogg's Snacks,Grocery,Snacks,Kellogg's,9.52,15.85
+386,IKEA Beds,Furniture,Beds,IKEA,305.16,577.48
+387,Adidas Sneakers,Apparel,Sneakers,Adidas,245.04,307.53
+388,Home Depot Tables,Furniture,Tables,Home Depot,229.66,303.69
+389,HarperCollins Self Help,Books,Self Help,HarperCollins,109.38,175.99
+390,Cuisinart Coffee Makers,Home & Kitchen,Coffee Makers,Cuisinart,133.49,213.37
+391,Nestlé Organic,Grocery,Organic,Nestlé,240.5,356.58
+392,Under Armour Fitness Gear,Sports,Fitness Gear,Under Armour,128.63,164.05
+393,Under Armour Yoga,Sports,Yoga,Under Armour,108.85,199.03
+394,Adidas T-Shirts,Apparel,T-Shirts,Adidas,161.39,204.85
+395,McGraw-Hill Self Help,Books,Self Help,McGraw-Hill,435.49,811.49
+396,Cuisinart Coffee Makers,Home & Kitchen,Coffee Makers,Cuisinart,416.2,522.32
+397,IKEA Storage,Furniture,Storage,IKEA,290.68,540.2
+398,Penguin Business,Books,Business,Penguin,272.67,423.14
+399,Maybelline Skincare,Beauty,Skincare,Maybelline,417.57,526.63
+400,Puma T-Shirts,Apparel,T-Shirts,Puma,53.23,76.49
+401,McGraw-Hill Self Help,Books,Self Help,McGraw-Hill,42.12,61.76
+402,Hamilton Beach Blenders,Home & Kitchen,Blenders,Hamilton Beach,135.26,217.93
+403,Nestlé Organic,Grocery,Organic,Nestlé,251.37,342.85
+404,Nivea Skincare,Beauty,Skincare,Nivea,106.13,156.42
+405,Dell Smartphones,Electronics,Smartphones,Dell,254.77,446.49
+406,Cuisinart Blenders,Home & Kitchen,Blenders,Cuisinart,372.17,615.33
+407,Nestlé Organic,Grocery,Organic,Nestlé,371.33,561.31
+408,Sony Headphones,Electronics,Headphones,Sony,252.23,472.32
+409,Coca-Cola Organic,Grocery,Organic,Coca-Cola,316.46,399.87
+410,Under Armour Cycling,Sports,Cycling,Under Armour,376.68,618.43
+411,Ashley Office Chairs,Furniture,Office Chairs,Ashley,166.8,225.11
+412,Herman Miller Office Chairs,Furniture,Office Chairs,Herman Miller,37.47,48.02
+413,Oxford Business,Books,Business,Oxford,114.34,176.54
+414,Reebok Camping,Sports,Camping,Reebok,403.01,525.5
+415,Oxford Self Help,Books,Self Help,Oxford,191.15,354.05
+416,Ashley Office Chairs,Furniture,Office Chairs,Ashley,267.78,430.78
+417,Cuisinart Cookware,Home & Kitchen,Cookware,Cuisinart,288.68,456.93
+418,Nivea Makeup,Beauty,Makeup,Nivea,280.26,379.6
+419,Ashley Storage,Furniture,Storage,Ashley,141.17,247.47
+420,Coca-Cola Beverages,Grocery,Beverages,Coca-Cola,362.8,644.89
+421,Columbia Cycling,Sports,Cycling,Columbia,336.82,618.27
+422,Hamilton Beach Coffee Makers,Home & Kitchen,Coffee Makers,Hamilton Beach,234.43,409.88
+423,Reebok Fitness Gear,Sports,Fitness Gear,Reebok,321.57,466.3
+424,HarperCollins Technology,Books,Technology,HarperCollins,424.5,640.53
+425,Zara Jackets,Apparel,Jackets,Zara,157.41,243.68
+426,Samsung Smartwatches,Electronics,Smartwatches,Samsung,376.67,608.7
+427,Home Depot Office Chairs,Furniture,Office Chairs,Home Depot,130.68,194.69
+428,Samsung Smartphones,Electronics,Smartphones,Samsung,105.96,142.4
+429,McGraw-Hill Technology,Books,Technology,McGraw-Hill,88.13,122.89
+430,Zara Jackets,Apparel,Jackets,Zara,415.36,556.81
+431,IKEA Tables,Furniture,Tables,IKEA,131.55,242.39
+432,IKEA Lighting,Home & Kitchen,Lighting,IKEA,89.25,162.71
+433,Adidas Sneakers,Apparel,Sneakers,Adidas,51.85,74.77
+434,Cuisinart Coffee Makers,Home & Kitchen,Coffee Makers,Cuisinart,19.69,25.73
+435,Kellogg's Beverages,Grocery,Beverages,Kellogg's,166.76,234.54
+436,IKEA Lighting,Home & Kitchen,Lighting,IKEA,275.02,428.66
+437,Samsung Smartwatches,Electronics,Smartwatches,Samsung,443.9,791.3
+438,Apple Smartphones,Electronics,Smartphones,Apple,378.84,617.94
+439,HP Headphones,Electronics,Headphones,HP,352.86,629.45
+440,Samsung Smartphones,Electronics,Smartphones,Samsung,27.93,36.64
+441,HP Laptops,Electronics,Laptops,HP,113.8,160.26
+442,Oxford Self Help,Books,Self Help,Oxford,275.05,358.96
+443,Apple Laptops,Electronics,Laptops,Apple,293.59,402.06
+444,Penguin Business,Books,Business,Penguin,174.54,239.07
+445,McGraw-Hill Business,Books,Business,McGraw-Hill,317.41,409.96
+446,McGraw-Hill Technology,Books,Technology,McGraw-Hill,9.09,14.02
+447,Philips Coffee Makers,Home & Kitchen,Coffee Makers,Philips,134.26,235.86
+448,Maybelline Perfume,Beauty,Perfume,Maybelline,44.62,66.94
+449,Kellogg's Pantry,Grocery,Pantry,Kellogg's,133.91,200.19
+450,Nestlé Organic,Grocery,Organic,Nestlé,204.22,359.13
+451,Puma Jackets,Apparel,Jackets,Puma,94.55,155.94
+452,Levi's T-Shirts,Apparel,T-Shirts,Levi's,438.52,670.12
+453,Ashley Beds,Furniture,Beds,Ashley,33.82,46.16
+454,Kellogg's Pantry,Grocery,Pantry,Kellogg's,63.26,111.3
+455,Hamilton Beach Blenders,Home & Kitchen,Blenders,Hamilton Beach,218.74,281.24
+456,Adidas T-Shirts,Apparel,T-Shirts,Adidas,66.36,85.94
+457,Levi's Sneakers,Apparel,Sneakers,Levi's,284.72,481.7
+458,General Mills Snacks,Grocery,Snacks,General Mills,286.11,446.5
+459,Ashley Tables,Furniture,Tables,Ashley,116.76,157.42
+460,Coca-Cola Snacks,Grocery,Snacks,Coca-Cola,266.91,346.06
+461,Hamilton Beach Lighting,Home & Kitchen,Lighting,Hamilton Beach,294.03,437.8
+462,L'Oréal Makeup,Beauty,Makeup,L'Oréal,44.74,80.52
+463,Under Armour Cycling,Sports,Cycling,Under Armour,25.7,47.81
+464,The Body Shop Makeup,Beauty,Makeup,The Body Shop,349.63,492.87
+465,Philips Coffee Makers,Home & Kitchen,Coffee Makers,Philips,99.57,141.27
+466,Oxford Business,Books,Business,Oxford,278.77,371.44
+467,Kellogg's Organic,Grocery,Organic,Kellogg's,224.97,362.19
+468,Coca-Cola Pantry,Grocery,Pantry,Coca-Cola,260.0,474.12
+469,HarperCollins Self Help,Books,Self Help,HarperCollins,26.23,34.46
+470,Reebok Fitness Gear,Sports,Fitness Gear,Reebok,363.29,492.76
+471,Ashley Beds,Furniture,Beds,Ashley,89.32,137.49
+472,L'Oréal Haircare,Beauty,Haircare,L'Oréal,364.02,570.46
+473,The North Face Camping,Sports,Camping,The North Face,105.51,187.29
+474,The Body Shop Makeup,Beauty,Makeup,The Body Shop,305.31,443.95
+475,Herman Miller Beds,Furniture,Beds,Herman Miller,123.0,189.03
+476,Columbia Yoga,Sports,Yoga,Columbia,80.79,143.74
+477,Under Armour Camping,Sports,Camping,Under Armour,17.58,26.62
+478,Philips Cookware,Home & Kitchen,Cookware,Philips,431.69,701.97
+479,Herman Miller Storage,Furniture,Storage,Herman Miller,243.95,357.87
+480,Nike Jeans,Apparel,Jeans,Nike,390.93,683.29
+481,General Mills Pantry,Grocery,Pantry,General Mills,87.26,162.66
+482,Oxford Fiction,Books,Fiction,Oxford,266.26,370.12
+483,Under Armour Cycling,Sports,Cycling,Under Armour,65.9,87.1
+484,IKEA Storage,Furniture,Storage,IKEA,90.23,158.97
+485,Reebok Yoga,Sports,Yoga,Reebok,251.15,453.85
+486,Sony Headphones,Electronics,Headphones,Sony,437.83,753.06
+487,Coca-Cola Beverages,Grocery,Beverages,Coca-Cola,59.37,94.27
+488,Apple Smartwatches,Electronics,Smartwatches,Apple,98.0,163.89
+489,Hamilton Beach Blenders,Home & Kitchen,Blenders,Hamilton Beach,208.13,352.24
+490,Cuisinart Coffee Makers,Home & Kitchen,Coffee Makers,Cuisinart,204.56,352.91
+491,Hamilton Beach Blenders,Home & Kitchen,Blenders,Hamilton Beach,147.96,253.98
+492,Herman Miller Beds,Furniture,Beds,Herman Miller,346.54,533.47
+493,Herman Miller Tables,Furniture,Tables,Herman Miller,286.52,483.1
+494,IKEA Tables,Furniture,Tables,IKEA,57.87,109.52
+495,Philips Blenders,Home & Kitchen,Blenders,Philips,401.97,690.6
+496,Columbia Camping,Sports,Camping,Columbia,179.36,253.71
+497,Maybelline Perfume,Beauty,Perfume,Maybelline,194.9,300.81
+498,Home Depot Office Chairs,Furniture,Office Chairs,Home Depot,422.82,718.53
+499,IKEA Beds,Furniture,Beds,IKEA,316.21,473.61
+500,McGraw-Hill Technology,Books,Technology,McGraw-Hill,401.67,730.98
+501,Hamilton Beach Blenders,Home & Kitchen,Blenders,Hamilton Beach,413.41,591.98
+502,Samsung Laptops,Electronics,Laptops,Samsung,72.34,119.65
+503,Puma Jeans,Apparel,Jeans,Puma,30.06,50.34
+504,Apple Laptops,Electronics,Laptops,Apple,405.32,583.52
+505,Puma Sneakers,Apparel,Sneakers,Puma,355.89,567.6
+506,Samsung Laptops,Electronics,Laptops,Samsung,428.63,740.22
+507,Sony Headphones,Electronics,Headphones,Sony,290.02,374.07
+508,Samsung Headphones,Electronics,Headphones,Samsung,36.23,54.84
+509,HarperCollins Fiction,Books,Fiction,HarperCollins,376.47,517.31
+510,Zara Jackets,Apparel,Jackets,Zara,293.41,457.79
+511,Coca-Cola Organic,Grocery,Organic,Coca-Cola,231.51,319.05
+512,Dell Laptops,Electronics,Laptops,Dell,236.21,344.05
+513,Under Armour Yoga,Sports,Yoga,Under Armour,223.28,397.48
+514,Under Armour Fitness Gear,Sports,Fitness Gear,Under Armour,433.23,712.81
+515,Philips Lighting,Home & Kitchen,Lighting,Philips,186.92,307.32
+516,L'Oréal Makeup,Beauty,Makeup,L'Oréal,200.68,264.77
+517,Herman Miller Beds,Furniture,Beds,Herman Miller,57.87,93.73
+518,General Mills Pantry,Grocery,Pantry,General Mills,165.46,285.96
+519,Maybelline Perfume,Beauty,Perfume,Maybelline,190.91,297.77
+520,Apple Headphones,Electronics,Headphones,Apple,155.12,292.61
+521,Maybelline Haircare,Beauty,Haircare,Maybelline,120.97,201.82
+522,Levi's Jackets,Apparel,Jackets,Levi's,152.6,260.74
+523,McGraw-Hill Self Help,Books,Self Help,McGraw-Hill,428.72,811.05
+524,Cuisinart Cookware,Home & Kitchen,Cookware,Cuisinart,179.45,301.23
+525,Levi's Sneakers,Apparel,Sneakers,Levi's,156.14,199.57
+526,Oxford Technology,Books,Technology,Oxford,197.07,308.45
+527,Maybelline Skincare,Beauty,Skincare,Maybelline,10.86,19.14
+528,HarperCollins Self Help,Books,Self Help,HarperCollins,406.22,629.77
+529,General Mills Pantry,Grocery,Pantry,General Mills,269.9,479.67
+530,The Body Shop Haircare,Beauty,Haircare,The Body Shop,38.78,57.83
+531,Sony Smartphones,Electronics,Smartphones,Sony,63.6,100.91
+532,Under Armour Yoga,Sports,Yoga,Under Armour,435.98,546.23
+533,Kellogg's Beverages,Grocery,Beverages,Kellogg's,244.55,395.39
+534,Kellogg's Beverages,Grocery,Beverages,Kellogg's,290.4,507.5
+535,Nivea Perfume,Beauty,Perfume,Nivea,358.66,557.7
+536,Zara T-Shirts,Apparel,T-Shirts,Zara,137.28,200.07
+537,Nestlé Pantry,Grocery,Pantry,Nestlé,8.48,13.92
+538,Apple Smartwatches,Electronics,Smartwatches,Apple,72.72,93.17
+539,Cuisinart Cookware,Home & Kitchen,Cookware,Cuisinart,93.51,157.92
+540,Kellogg's Beverages,Grocery,Beverages,Kellogg's,162.17,272.14
+541,Kellogg's Pantry,Grocery,Pantry,Kellogg's,342.77,614.33
+542,Herman Miller Office Chairs,Furniture,Office Chairs,Herman Miller,55.88,83.1
+543,Herman Miller Storage,Furniture,Storage,Herman Miller,185.97,287.49
+544,Reebok Fitness Gear,Sports,Fitness Gear,Reebok,239.61,336.04
+545,Under Armour Camping,Sports,Camping,Under Armour,15.72,26.94
+546,Hamilton Beach Coffee Makers,Home & Kitchen,Coffee Makers,Hamilton Beach,425.68,805.03
+547,Home Depot Storage,Furniture,Storage,Home Depot,352.91,584.31
+548,Philips Coffee Makers,Home & Kitchen,Coffee Makers,Philips,264.12,460.67
+549,Nivea Skincare,Beauty,Skincare,Nivea,17.39,29.57
+550,General Mills Beverages,Grocery,Beverages,General Mills,30.13,39.9
+551,Kellogg's Snacks,Grocery,Snacks,Kellogg's,409.28,599.06
+552,Nike T-Shirts,Apparel,T-Shirts,Nike,183.46,328.16
+553,Philips Lighting,Home & Kitchen,Lighting,Philips,21.58,27.43
+554,Home Depot Storage,Furniture,Storage,Home Depot,303.89,546.71
+555,HarperCollins Business,Books,Business,HarperCollins,105.53,151.74
+556,Nivea Haircare,Beauty,Haircare,Nivea,403.34,661.51
+557,Zara Jackets,Apparel,Jackets,Zara,186.09,301.58
+558,Columbia Yoga,Sports,Yoga,Columbia,436.87,747.95
+559,Ashley Beds,Furniture,Beds,Ashley,308.02,433.09
+560,Cuisinart Blenders,Home & Kitchen,Blenders,Cuisinart,48.5,91.99
+561,General Mills Beverages,Grocery,Beverages,General Mills,195.09,262.41
+562,IKEA Cookware,Home & Kitchen,Cookware,IKEA,246.12,349.86
+563,Cuisinart Lighting,Home & Kitchen,Lighting,Cuisinart,136.22,173.76
+564,Apple Smartphones,Electronics,Smartphones,Apple,249.38,419.37
+565,Levi's Jackets,Apparel,Jackets,Levi's,357.14,520.62
+566,Sony Headphones,Electronics,Headphones,Sony,100.14,134.5
+567,Adidas Sneakers,Apparel,Sneakers,Adidas,330.5,601.98
+568,The Body Shop Perfume,Beauty,Perfume,The Body Shop,405.18,729.02
+569,Maybelline Makeup,Beauty,Makeup,Maybelline,366.83,479.86
+570,Apple Laptops,Electronics,Laptops,Apple,268.49,427.47
+571,Nivea Skincare,Beauty,Skincare,Nivea,238.3,410.5
+572,Columbia Fitness Gear,Sports,Fitness Gear,Columbia,240.81,454.78
+573,The Body Shop Haircare,Beauty,Haircare,The Body Shop,36.5,58.53
+574,Cuisinart Blenders,Home & Kitchen,Blenders,Cuisinart,29.82,42.36
+575,Nivea Makeup,Beauty,Makeup,Nivea,195.72,275.49
+576,Home Depot Beds,Furniture,Beds,Home Depot,243.93,406.82
+577,Adidas Jeans,Apparel,Jeans,Adidas,306.08,467.97
+578,Zara Jackets,Apparel,Jackets,Zara,141.97,219.81
+579,Under Armour Yoga,Sports,Yoga,Under Armour,393.34,724.68
+580,L'Oréal Skincare,Beauty,Skincare,L'Oréal,24.06,35.53
+581,L'Oréal Perfume,Beauty,Perfume,L'Oréal,389.01,595.66
+582,The Body Shop Makeup,Beauty,Makeup,The Body Shop,440.6,577.86
+583,Adidas Jackets,Apparel,Jackets,Adidas,302.93,498.07
+584,Coca-Cola Pantry,Grocery,Pantry,Coca-Cola,294.26,512.71
+585,Levi's Sneakers,Apparel,Sneakers,Levi's,196.8,334.27
+586,Levi's Sneakers,Apparel,Sneakers,Levi's,183.97,337.34
+587,Maybelline Makeup,Beauty,Makeup,Maybelline,199.14,317.01
+588,Penguin Fiction,Books,Fiction,Penguin,330.09,497.69
+589,IKEA Lighting,Home & Kitchen,Lighting,IKEA,83.98,113.65
+590,Herman Miller Beds,Furniture,Beds,Herman Miller,204.18,365.49
+591,Dell Smartphones,Electronics,Smartphones,Dell,292.46,381.85
+592,Home Depot Storage,Furniture,Storage,Home Depot,90.77,167.55
+593,Sony Smartwatches,Electronics,Smartwatches,Sony,264.7,372.48
+594,HarperCollins Fiction,Books,Fiction,HarperCollins,150.97,249.8
+595,Nestlé Pantry,Grocery,Pantry,Nestlé,199.75,376.22
+596,Coca-Cola Pantry,Grocery,Pantry,Coca-Cola,19.02,34.14
+597,McGraw-Hill Fiction,Books,Fiction,McGraw-Hill,20.96,27.19
+598,Reebok Fitness Gear,Sports,Fitness Gear,Reebok,56.34,105.11
+599,Herman Miller Storage,Furniture,Storage,Herman Miller,251.73,345.5
+600,Zara Jeans,Apparel,Jeans,Zara,431.11,780.71
+601,IKEA Storage,Furniture,Storage,IKEA,244.2,375.31
+602,Zara Jackets,Apparel,Jackets,Zara,197.41,253.96
+603,Penguin Fiction,Books,Fiction,Penguin,325.53,445.77
+604,Reebok Cycling,Sports,Cycling,Reebok,256.04,468.0
+605,Penguin Business,Books,Business,Penguin,284.9,475.12
+606,Philips Coffee Makers,Home & Kitchen,Coffee Makers,Philips,62.58,107.96
+607,Philips Cookware,Home & Kitchen,Cookware,Philips,36.2,57.18
+608,Sony Smartwatches,Electronics,Smartwatches,Sony,83.54,145.38
+609,HP Smartwatches,Electronics,Smartwatches,HP,160.33,304.15
+610,Cuisinart Coffee Makers,Home & Kitchen,Coffee Makers,Cuisinart,188.37,261.28
+611,Levi's T-Shirts,Apparel,T-Shirts,Levi's,82.32,105.14
+612,Kellogg's Beverages,Grocery,Beverages,Kellogg's,423.67,753.31
+613,IKEA Lighting,Home & Kitchen,Lighting,IKEA,69.39,118.39
+614,Nestlé Organic,Grocery,Organic,Nestlé,215.55,380.49
+615,The North Face Fitness Gear,Sports,Fitness Gear,The North Face,226.71,398.61
+616,Puma Jackets,Apparel,Jackets,Puma,180.83,304.01
+617,Oxford Business,Books,Business,Oxford,121.02,207.94
+618,Coca-Cola Beverages,Grocery,Beverages,Coca-Cola,293.51,415.18
+619,McGraw-Hill Self Help,Books,Self Help,McGraw-Hill,154.0,199.06
+620,Herman Miller Beds,Furniture,Beds,Herman Miller,164.44,298.97
+621,Maybelline Haircare,Beauty,Haircare,Maybelline,355.65,574.38
+622,Nivea Haircare,Beauty,Haircare,Nivea,286.45,517.2
+623,General Mills Beverages,Grocery,Beverages,General Mills,440.56,788.35
+624,HarperCollins Self Help,Books,Self Help,HarperCollins,20.95,35.22
+625,Coca-Cola Pantry,Grocery,Pantry,Coca-Cola,239.84,300.51
+626,Columbia Cycling,Sports,Cycling,Columbia,349.73,585.02
+627,The Body Shop Haircare,Beauty,Haircare,The Body Shop,115.78,218.13
+628,IKEA Storage,Furniture,Storage,IKEA,165.37,288.74
+629,Under Armour Camping,Sports,Camping,Under Armour,167.64,288.09
+630,IKEA Cookware,Home & Kitchen,Cookware,IKEA,212.86,367.47
+631,Dell Laptops,Electronics,Laptops,Dell,95.11,129.53
+632,Nivea Skincare,Beauty,Skincare,Nivea,205.5,379.05
+633,Coca-Cola Beverages,Grocery,Beverages,Coca-Cola,127.18,224.16
+634,HarperCollins Fiction,Books,Fiction,HarperCollins,256.5,325.39
+635,Ashley Tables,Furniture,Tables,Ashley,255.12,377.13
+636,HarperCollins Fiction,Books,Fiction,HarperCollins,312.59,519.97
+637,Under Armour Camping,Sports,Camping,Under Armour,298.81,559.86
+638,Adidas Jackets,Apparel,Jackets,Adidas,159.79,291.63
+639,Hamilton Beach Lighting,Home & Kitchen,Lighting,Hamilton Beach,349.13,592.24
+640,Nivea Perfume,Beauty,Perfume,Nivea,282.23,505.5
+641,Penguin Self Help,Books,Self Help,Penguin,360.49,620.47
+642,Adidas T-Shirts,Apparel,T-Shirts,Adidas,113.64,168.09
+643,Samsung Headphones,Electronics,Headphones,Samsung,185.29,253.85
+644,Nestlé Organic,Grocery,Organic,Nestlé,251.7,452.13
+645,Ashley Tables,Furniture,Tables,Ashley,57.07,73.23
+646,HarperCollins Business,Books,Business,HarperCollins,241.61,389.02
+647,McGraw-Hill Technology,Books,Technology,McGraw-Hill,159.26,207.38
+648,IKEA Office Chairs,Furniture,Office Chairs,IKEA,266.39,389.12
+649,Puma Sneakers,Apparel,Sneakers,Puma,160.06,237.27
+650,L'Oréal Makeup,Beauty,Makeup,L'Oréal,416.32,633.48
+651,Kellogg's Beverages,Grocery,Beverages,Kellogg's,191.75,264.59
+652,General Mills Organic,Grocery,Organic,General Mills,50.2,90.27
+653,Levi's Jackets,Apparel,Jackets,Levi's,173.55,264.68
+654,Hamilton Beach Lighting,Home & Kitchen,Lighting,Hamilton Beach,398.27,542.83
+655,Ashley Office Chairs,Furniture,Office Chairs,Ashley,240.37,380.33
+656,Nestlé Pantry,Grocery,Pantry,Nestlé,14.24,23.55
+657,HP Smartwatches,Electronics,Smartwatches,HP,111.45,183.03
+658,IKEA Tables,Furniture,Tables,IKEA,357.22,501.06
+659,Oxford Fiction,Books,Fiction,Oxford,337.17,627.7
+660,Under Armour Camping,Sports,Camping,Under Armour,322.83,554.85
+661,IKEA Coffee Makers,Home & Kitchen,Coffee Makers,IKEA,202.8,342.7
+662,Adidas Jeans,Apparel,Jeans,Adidas,131.94,184.58
+663,HP Headphones,Electronics,Headphones,HP,160.12,297.54
+664,Under Armour Cycling,Sports,Cycling,Under Armour,72.2,118.77
+665,The Body Shop Makeup,Beauty,Makeup,The Body Shop,169.89,307.22
+666,Cuisinart Coffee Makers,Home & Kitchen,Coffee Makers,Cuisinart,55.32,78.33
+667,Coca-Cola Organic,Grocery,Organic,Coca-Cola,203.17,315.58
+668,Puma T-Shirts,Apparel,T-Shirts,Puma,137.42,173.94
+669,Columbia Camping,Sports,Camping,Columbia,403.72,641.46
+670,Maybelline Haircare,Beauty,Haircare,Maybelline,200.66,331.04
+671,L'Oréal Skincare,Beauty,Skincare,L'Oréal,311.07,561.87
+672,Kellogg's Pantry,Grocery,Pantry,Kellogg's,307.77,406.16
+673,Samsung Smartwatches,Electronics,Smartwatches,Samsung,310.03,410.65
+674,General Mills Beverages,Grocery,Beverages,General Mills,407.24,763.15
+675,Adidas Sneakers,Apparel,Sneakers,Adidas,386.9,611.69
+676,IKEA Tables,Furniture,Tables,IKEA,336.69,580.87
+677,Nestlé Beverages,Grocery,Beverages,Nestlé,77.28,126.42
+678,L'Oréal Makeup,Beauty,Makeup,L'Oréal,355.79,547.11
+679,General Mills Pantry,Grocery,Pantry,General Mills,58.35,73.96
+680,IKEA Lighting,Home & Kitchen,Lighting,IKEA,8.43,14.06
+681,McGraw-Hill Fiction,Books,Fiction,McGraw-Hill,389.62,501.33
+682,Under Armour Camping,Sports,Camping,Under Armour,12.58,23.81
+683,Dell Smartphones,Electronics,Smartphones,Dell,336.14,533.95
+684,Nestlé Snacks,Grocery,Snacks,Nestlé,337.19,489.36
+685,HarperCollins Fiction,Books,Fiction,HarperCollins,270.74,426.94
+686,Kellogg's Pantry,Grocery,Pantry,Kellogg's,113.08,198.62
+687,Columbia Fitness Gear,Sports,Fitness Gear,Columbia,128.73,218.22
+688,Coca-Cola Organic,Grocery,Organic,Coca-Cola,284.44,454.74
+689,IKEA Coffee Makers,Home & Kitchen,Coffee Makers,IKEA,247.43,324.77
+690,Zara Jeans,Apparel,Jeans,Zara,301.94,465.04
+691,Puma T-Shirts,Apparel,T-Shirts,Puma,52.26,73.63
+692,IKEA Office Chairs,Furniture,Office Chairs,IKEA,249.11,337.24
+693,Samsung Laptops,Electronics,Laptops,Samsung,244.65,392.78
+694,HarperCollins Self Help,Books,Self Help,HarperCollins,21.93,35.25
+695,Nivea Skincare,Beauty,Skincare,Nivea,239.15,411.43
+696,Herman Miller Tables,Furniture,Tables,Herman Miller,379.76,533.34
+697,Adidas Sneakers,Apparel,Sneakers,Adidas,334.32,548.34
+698,General Mills Organic,Grocery,Organic,General Mills,197.36,270.33
+699,Sony Laptops,Electronics,Laptops,Sony,65.2,92.39
+700,Levi's T-Shirts,Apparel,T-Shirts,Levi's,411.69,636.84
+701,Ashley Tables,Furniture,Tables,Ashley,255.8,464.63
+702,Apple Headphones,Electronics,Headphones,Apple,87.69,135.76
+703,Penguin Fiction,Books,Fiction,Penguin,397.91,648.47
+704,Puma Jackets,Apparel,Jackets,Puma,167.92,311.93
+705,Home Depot Beds,Furniture,Beds,Home Depot,280.64,413.57
+706,Home Depot Office Chairs,Furniture,Office Chairs,Home Depot,208.46,328.12
+707,Nivea Makeup,Beauty,Makeup,Nivea,332.59,591.04
+708,Herman Miller Tables,Furniture,Tables,Herman Miller,114.31,169.22
+709,Levi's Jeans,Apparel,Jeans,Levi's,346.09,518.48
+710,Kellogg's Beverages,Grocery,Beverages,Kellogg's,172.54,271.12
+711,Nestlé Snacks,Grocery,Snacks,Nestlé,248.66,448.54
+712,Kellogg's Organic,Grocery,Organic,Kellogg's,81.32,109.04
+713,Under Armour Yoga,Sports,Yoga,Under Armour,141.45,249.21
+714,Herman Miller Tables,Furniture,Tables,Herman Miller,195.52,336.86
+715,Apple Headphones,Electronics,Headphones,Apple,39.66,61.36
+716,Adidas Jackets,Apparel,Jackets,Adidas,284.78,374.91
+717,Cuisinart Cookware,Home & Kitchen,Cookware,Cuisinart,57.81,87.17
+718,Herman Miller Tables,Furniture,Tables,Herman Miller,123.77,156.9
+719,The North Face Yoga,Sports,Yoga,The North Face,174.68,329.28
+720,IKEA Beds,Furniture,Beds,IKEA,103.67,166.73
+721,L'Oréal Skincare,Beauty,Skincare,L'Oréal,131.01,182.49
+722,Maybelline Makeup,Beauty,Makeup,Maybelline,313.02,407.3
+723,HarperCollins Self Help,Books,Self Help,HarperCollins,352.52,602.64
+724,Levi's Jeans,Apparel,Jeans,Levi's,421.29,631.58
+725,L'Oréal Haircare,Beauty,Haircare,L'Oréal,27.31,38.83
+726,IKEA Tables,Furniture,Tables,IKEA,44.22,68.26
+727,Hamilton Beach Coffee Makers,Home & Kitchen,Coffee Makers,Hamilton Beach,220.08,349.29
+728,HP Laptops,Electronics,Laptops,HP,58.48,99.58
+729,Herman Miller Office Chairs,Furniture,Office Chairs,Herman Miller,155.92,240.32
+730,The North Face Yoga,Sports,Yoga,The North Face,265.08,408.68
+731,Samsung Headphones,Electronics,Headphones,Samsung,419.0,560.47
+732,Kellogg's Snacks,Grocery,Snacks,Kellogg's,131.39,237.14
+733,McGraw-Hill Business,Books,Business,McGraw-Hill,236.42,310.11
+734,Levi's T-Shirts,Apparel,T-Shirts,Levi's,42.02,58.3
+735,HarperCollins Business,Books,Business,HarperCollins,49.86,75.55
+736,Zara Jeans,Apparel,Jeans,Zara,211.76,396.16
+737,HarperCollins Business,Books,Business,HarperCollins,337.22,586.64
+738,Zara Sneakers,Apparel,Sneakers,Zara,142.85,216.68
+739,Kellogg's Snacks,Grocery,Snacks,Kellogg's,261.69,478.78
+740,HP Smartwatches,Electronics,Smartwatches,HP,440.29,598.07
+741,Samsung Laptops,Electronics,Laptops,Samsung,292.21,367.73
+742,Levi's Sneakers,Apparel,Sneakers,Levi's,161.84,285.97
+743,IKEA Blenders,Home & Kitchen,Blenders,IKEA,106.04,200.35
+744,L'Oréal Makeup,Beauty,Makeup,L'Oréal,362.63,510.35
+745,Coca-Cola Organic,Grocery,Organic,Coca-Cola,263.65,458.83
+746,HP Headphones,Electronics,Headphones,HP,376.98,530.69
+747,Hamilton Beach Cookware,Home & Kitchen,Cookware,Hamilton Beach,172.23,302.22
+748,Nivea Haircare,Beauty,Haircare,Nivea,407.48,726.62
+749,Maybelline Skincare,Beauty,Skincare,Maybelline,220.97,316.21
+750,Maybelline Perfume,Beauty,Perfume,Maybelline,410.56,720.61
+751,Oxford Fiction,Books,Fiction,Oxford,365.46,473.39
+752,Philips Cookware,Home & Kitchen,Cookware,Philips,286.17,514.53
+753,Reebok Yoga,Sports,Yoga,Reebok,404.93,744.26
+754,Adidas Jeans,Apparel,Jeans,Adidas,187.37,238.76
+755,Ashley Tables,Furniture,Tables,Ashley,166.24,218.35
+756,The Body Shop Haircare,Beauty,Haircare,The Body Shop,111.32,161.87
+757,Maybelline Skincare,Beauty,Skincare,Maybelline,11.84,20.74
+758,Coca-Cola Pantry,Grocery,Pantry,Coca-Cola,350.63,579.99
+759,Ashley Storage,Furniture,Storage,Ashley,397.81,647.05
+760,Coca-Cola Beverages,Grocery,Beverages,Coca-Cola,412.28,523.96
+761,IKEA Blenders,Home & Kitchen,Blenders,IKEA,221.69,388.99
+762,L'Oréal Haircare,Beauty,Haircare,L'Oréal,192.99,304.99
+763,Adidas Jeans,Apparel,Jeans,Adidas,433.64,674.66
+764,IKEA Beds,Furniture,Beds,IKEA,219.37,293.62
+765,Coca-Cola Beverages,Grocery,Beverages,Coca-Cola,438.78,749.93
+766,Cuisinart Cookware,Home & Kitchen,Cookware,Cuisinart,295.5,493.52
+767,Columbia Fitness Gear,Sports,Fitness Gear,Columbia,366.36,472.55
+768,Maybelline Perfume,Beauty,Perfume,Maybelline,199.77,289.78
+769,HP Laptops,Electronics,Laptops,HP,52.15,92.0
+770,Columbia Camping,Sports,Camping,Columbia,139.07,261.7
+771,Under Armour Cycling,Sports,Cycling,Under Armour,77.55,111.03
+772,McGraw-Hill Fiction,Books,Fiction,McGraw-Hill,202.13,298.78
+773,Zara T-Shirts,Apparel,T-Shirts,Zara,196.2,253.56
+774,McGraw-Hill Business,Books,Business,McGraw-Hill,11.56,20.48
+775,The North Face Fitness Gear,Sports,Fitness Gear,The North Face,226.79,311.85
+776,Levi's Jeans,Apparel,Jeans,Levi's,25.21,36.61
+777,Hamilton Beach Cookware,Home & Kitchen,Cookware,Hamilton Beach,445.63,755.27
+778,Dell Smartphones,Electronics,Smartphones,Dell,388.15,653.57
+779,Adidas T-Shirts,Apparel,T-Shirts,Adidas,148.69,216.74
+780,Columbia Cycling,Sports,Cycling,Columbia,23.57,44.12
+781,Nivea Makeup,Beauty,Makeup,Nivea,322.32,493.57
+782,Home Depot Tables,Furniture,Tables,Home Depot,259.87,364.32
+783,Ashley Office Chairs,Furniture,Office Chairs,Ashley,49.05,63.4
+784,Maybelline Skincare,Beauty,Skincare,Maybelline,354.28,513.21
+785,The North Face Cycling,Sports,Cycling,The North Face,8.97,13.69
+786,Hamilton Beach Coffee Makers,Home & Kitchen,Coffee Makers,Hamilton Beach,189.27,261.39
+787,Columbia Cycling,Sports,Cycling,Columbia,121.75,189.59
+788,Levi's Sneakers,Apparel,Sneakers,Levi's,406.92,575.94
+789,Sony Smartwatches,Electronics,Smartwatches,Sony,366.88,500.51
+790,Nivea Perfume,Beauty,Perfume,Nivea,425.15,792.51
+791,Penguin Technology,Books,Technology,Penguin,206.8,285.95
+792,Samsung Headphones,Electronics,Headphones,Samsung,438.54,791.2
+793,Oxford Technology,Books,Technology,Oxford,380.84,690.33
+794,Nivea Makeup,Beauty,Makeup,Nivea,133.25,184.71
+795,Levi's Sneakers,Apparel,Sneakers,Levi's,153.04,217.03
+796,Nike Jeans,Apparel,Jeans,Nike,24.63,40.26
+797,HarperCollins Technology,Books,Technology,HarperCollins,251.31,469.25
+798,The Body Shop Haircare,Beauty,Haircare,The Body Shop,334.89,551.51
+799,Herman Miller Beds,Furniture,Beds,Herman Miller,197.93,323.2
+800,Under Armour Yoga,Sports,Yoga,Under Armour,188.59,248.79
+801,HP Smartwatches,Electronics,Smartwatches,HP,30.76,55.37
+802,Kellogg's Snacks,Grocery,Snacks,Kellogg's,19.63,34.22
+803,Under Armour Yoga,Sports,Yoga,Under Armour,156.83,245.01
+804,Oxford Business,Books,Business,Oxford,329.73,412.17
+805,Oxford Fiction,Books,Fiction,Oxford,425.11,721.01
+806,Ashley Beds,Furniture,Beds,Ashley,123.26,225.13
+807,Hamilton Beach Coffee Makers,Home & Kitchen,Coffee Makers,Hamilton Beach,314.88,592.06
+808,McGraw-Hill Business,Books,Business,McGraw-Hill,16.24,30.61
+809,Under Armour Camping,Sports,Camping,Under Armour,293.41,515.82
+810,Herman Miller Tables,Furniture,Tables,Herman Miller,159.67,204.32
+811,Reebok Cycling,Sports,Cycling,Reebok,39.87,71.38
+812,IKEA Cookware,Home & Kitchen,Cookware,IKEA,62.97,117.96
+813,Philips Cookware,Home & Kitchen,Cookware,Philips,441.31,747.41
+814,Nivea Haircare,Beauty,Haircare,Nivea,197.1,268.47
+815,IKEA Storage,Furniture,Storage,IKEA,286.1,499.07
+816,Maybelline Haircare,Beauty,Haircare,Maybelline,343.36,520.08
+817,Samsung Smartwatches,Electronics,Smartwatches,Samsung,150.8,222.88
+818,Apple Laptops,Electronics,Laptops,Apple,348.24,627.74
+819,IKEA Lighting,Home & Kitchen,Lighting,IKEA,273.68,357.05
+820,The Body Shop Skincare,Beauty,Skincare,The Body Shop,292.07,460.72
+821,Oxford Self Help,Books,Self Help,Oxford,211.17,335.91
+822,Nestlé Snacks,Grocery,Snacks,Nestlé,179.18,272.3
+823,Dell Smartphones,Electronics,Smartphones,Dell,103.31,149.55
+824,The North Face Cycling,Sports,Cycling,The North Face,186.11,327.1
+825,Home Depot Tables,Furniture,Tables,Home Depot,54.39,70.53
+826,Cuisinart Coffee Makers,Home & Kitchen,Coffee Makers,Cuisinart,171.89,290.8
+827,Nike Sneakers,Apparel,Sneakers,Nike,206.23,287.26
+828,Puma Sneakers,Apparel,Sneakers,Puma,131.73,195.26
+829,Nestlé Pantry,Grocery,Pantry,Nestlé,306.44,560.36
+830,Herman Miller Tables,Furniture,Tables,Herman Miller,204.47,297.21
+831,Dell Smartwatches,Electronics,Smartwatches,Dell,125.12,196.72
+832,McGraw-Hill Technology,Books,Technology,McGraw-Hill,295.33,549.79
+833,McGraw-Hill Self Help,Books,Self Help,McGraw-Hill,383.01,589.83
+834,Kellogg's Organic,Grocery,Organic,Kellogg's,433.34,762.51
+835,General Mills Pantry,Grocery,Pantry,General Mills,193.59,301.8
+836,Samsung Headphones,Electronics,Headphones,Samsung,17.96,32.57
+837,Ashley Beds,Furniture,Beds,Ashley,43.59,71.4
+838,McGraw-Hill Self Help,Books,Self Help,McGraw-Hill,47.01,68.45
+839,Nestlé Beverages,Grocery,Beverages,Nestlé,34.25,55.91
+840,HP Laptops,Electronics,Laptops,HP,384.19,664.65
+841,Herman Miller Storage,Furniture,Storage,Herman Miller,165.82,261.84
+842,The Body Shop Haircare,Beauty,Haircare,The Body Shop,159.79,254.3
+843,McGraw-Hill Business,Books,Business,McGraw-Hill,116.73,218.28
+844,Nivea Perfume,Beauty,Perfume,Nivea,197.99,251.59
+845,Sony Laptops,Electronics,Laptops,Sony,214.16,386.78
+846,Nike T-Shirts,Apparel,T-Shirts,Nike,333.14,592.89
+847,Penguin Business,Books,Business,Penguin,42.77,72.63
+848,IKEA Storage,Furniture,Storage,IKEA,46.35,61.0
+849,Oxford Self Help,Books,Self Help,Oxford,356.1,509.17
+850,Ashley Office Chairs,Furniture,Office Chairs,Ashley,330.73,514.53
+851,Herman Miller Office Chairs,Furniture,Office Chairs,Herman Miller,233.92,394.11
+852,Reebok Yoga,Sports,Yoga,Reebok,184.75,309.1
+853,IKEA Tables,Furniture,Tables,IKEA,335.25,574.22
+854,McGraw-Hill Business,Books,Business,McGraw-Hill,440.25,718.05
+855,Sony Laptops,Electronics,Laptops,Sony,325.5,555.27
+856,Maybelline Skincare,Beauty,Skincare,Maybelline,261.82,358.92
+857,IKEA Storage,Furniture,Storage,IKEA,147.47,264.68
+858,Maybelline Makeup,Beauty,Makeup,Maybelline,412.26,533.3
+859,Apple Headphones,Electronics,Headphones,Apple,103.6,135.44
+860,IKEA Beds,Furniture,Beds,IKEA,144.28,209.19
+861,L'Oréal Perfume,Beauty,Perfume,L'Oréal,119.97,207.14
+862,McGraw-Hill Self Help,Books,Self Help,McGraw-Hill,209.2,379.09
+863,Cuisinart Blenders,Home & Kitchen,Blenders,Cuisinart,152.67,216.88
+864,Adidas T-Shirts,Apparel,T-Shirts,Adidas,413.02,576.93
+865,Coca-Cola Beverages,Grocery,Beverages,Coca-Cola,446.51,714.07
+866,Ashley Beds,Furniture,Beds,Ashley,417.15,755.85
+867,Kellogg's Organic,Grocery,Organic,Kellogg's,98.07,184.38
+868,HarperCollins Fiction,Books,Fiction,HarperCollins,11.83,17.52
+869,McGraw-Hill Self Help,Books,Self Help,McGraw-Hill,406.11,763.82
+870,McGraw-Hill Fiction,Books,Fiction,McGraw-Hill,100.84,166.82
+871,Penguin Self Help,Books,Self Help,Penguin,224.12,367.89
+872,McGraw-Hill Fiction,Books,Fiction,McGraw-Hill,320.0,540.9
+873,Zara Jeans,Apparel,Jeans,Zara,440.81,645.65
+874,Levi's Sneakers,Apparel,Sneakers,Levi's,160.56,265.49
+875,L'Oréal Perfume,Beauty,Perfume,L'Oréal,267.72,388.78
+876,Nike T-Shirts,Apparel,T-Shirts,Nike,446.8,837.45
+877,Levi's Jackets,Apparel,Jackets,Levi's,91.57,122.03
+878,Cuisinart Cookware,Home & Kitchen,Cookware,Cuisinart,53.44,87.93
+879,HarperCollins Business,Books,Business,HarperCollins,440.31,792.8
+880,Nike Jeans,Apparel,Jeans,Nike,235.63,318.24
+881,L'Oréal Haircare,Beauty,Haircare,L'Oréal,445.64,642.71
+882,Home Depot Office Chairs,Furniture,Office Chairs,Home Depot,118.26,173.37
+883,HarperCollins Technology,Books,Technology,HarperCollins,383.25,716.28
+884,Penguin Self Help,Books,Self Help,Penguin,91.9,163.17
+885,Reebok Fitness Gear,Sports,Fitness Gear,Reebok,202.9,265.22
+886,Zara T-Shirts,Apparel,T-Shirts,Zara,449.92,778.93
+887,McGraw-Hill Technology,Books,Technology,McGraw-Hill,149.34,226.16
+888,Ashley Tables,Furniture,Tables,Ashley,151.89,277.37
+889,Zara Jeans,Apparel,Jeans,Zara,269.23,361.28
+890,Columbia Camping,Sports,Camping,Columbia,32.34,46.87
+891,Nike T-Shirts,Apparel,T-Shirts,Nike,193.35,254.84
+892,IKEA Beds,Furniture,Beds,IKEA,15.63,28.63
+893,Hamilton Beach Coffee Makers,Home & Kitchen,Coffee Makers,Hamilton Beach,67.23,116.38
+894,Herman Miller Tables,Furniture,Tables,Herman Miller,372.31,689.25
+895,IKEA Blenders,Home & Kitchen,Blenders,IKEA,165.28,275.15
+896,IKEA Lighting,Home & Kitchen,Lighting,IKEA,429.93,545.93
+897,Nivea Haircare,Beauty,Haircare,Nivea,261.24,484.88
+898,Nike T-Shirts,Apparel,T-Shirts,Nike,160.61,224.81
+899,HarperCollins Business,Books,Business,HarperCollins,343.95,553.18
+900,Nestlé Snacks,Grocery,Snacks,Nestlé,77.79,98.78
+901,Coca-Cola Organic,Grocery,Organic,Coca-Cola,280.13,484.0
+902,Reebok Cycling,Sports,Cycling,Reebok,423.16,568.76
+903,McGraw-Hill Fiction,Books,Fiction,McGraw-Hill,155.93,286.23
+904,HP Headphones,Electronics,Headphones,HP,398.99,706.95
+905,HP Smartphones,Electronics,Smartphones,HP,184.55,327.37
+906,HP Headphones,Electronics,Headphones,HP,20.68,36.49
+907,Philips Cookware,Home & Kitchen,Cookware,Philips,192.98,286.21
+908,The North Face Yoga,Sports,Yoga,The North Face,207.41,367.74
+909,Penguin Fiction,Books,Fiction,Penguin,121.67,158.69
+910,Oxford Business,Books,Business,Oxford,433.62,615.19
+911,Dell Laptops,Electronics,Laptops,Dell,153.52,275.82
+912,Home Depot Tables,Furniture,Tables,Home Depot,235.55,369.79
+913,Coca-Cola Pantry,Grocery,Pantry,Coca-Cola,196.1,370.36
+914,Maybelline Skincare,Beauty,Skincare,Maybelline,180.09,337.37
+915,Home Depot Tables,Furniture,Tables,Home Depot,380.76,481.65
+916,Adidas T-Shirts,Apparel,T-Shirts,Adidas,253.76,318.7
+917,The North Face Yoga,Sports,Yoga,The North Face,302.11,465.46
+918,Adidas T-Shirts,Apparel,T-Shirts,Adidas,232.95,322.58
+919,Zara Jackets,Apparel,Jackets,Zara,267.39,506.36
+920,HarperCollins Self Help,Books,Self Help,HarperCollins,428.23,693.82
+921,Under Armour Fitness Gear,Sports,Fitness Gear,Under Armour,122.75,217.98
+922,Samsung Headphones,Electronics,Headphones,Samsung,143.97,191.95
+923,L'Oréal Haircare,Beauty,Haircare,L'Oréal,431.13,653.48
+924,The Body Shop Skincare,Beauty,Skincare,The Body Shop,330.09,439.67
+925,IKEA Beds,Furniture,Beds,IKEA,365.06,517.03
+926,Ashley Beds,Furniture,Beds,Ashley,175.96,295.53
+927,Cuisinart Cookware,Home & Kitchen,Cookware,Cuisinart,393.71,532.79
+928,Philips Blenders,Home & Kitchen,Blenders,Philips,240.91,325.29
+929,Penguin Self Help,Books,Self Help,Penguin,201.06,317.97
+930,McGraw-Hill Business,Books,Business,McGraw-Hill,309.23,553.73
+931,General Mills Pantry,Grocery,Pantry,General Mills,230.05,378.9
+932,Ashley Storage,Furniture,Storage,Ashley,362.36,504.49
+933,The North Face Camping,Sports,Camping,The North Face,375.28,584.95
+934,Cuisinart Blenders,Home & Kitchen,Blenders,Cuisinart,165.98,229.12
+935,Coca-Cola Organic,Grocery,Organic,Coca-Cola,310.19,530.71
+936,Hamilton Beach Lighting,Home & Kitchen,Lighting,Hamilton Beach,245.55,379.93
+937,Under Armour Fitness Gear,Sports,Fitness Gear,Under Armour,319.94,460.47
+938,Herman Miller Tables,Furniture,Tables,Herman Miller,204.14,356.1
+939,Levi's Sneakers,Apparel,Sneakers,Levi's,121.67,169.8
+940,Ashley Storage,Furniture,Storage,Ashley,39.8,59.02
+941,IKEA Storage,Furniture,Storage,IKEA,278.23,427.47
+942,IKEA Tables,Furniture,Tables,IKEA,411.77,528.05
+943,Maybelline Haircare,Beauty,Haircare,Maybelline,34.97,46.22
+944,L'Oréal Skincare,Beauty,Skincare,L'Oréal,343.3,502.16
+945,Nestlé Beverages,Grocery,Beverages,Nestlé,415.51,558.44
+946,The North Face Cycling,Sports,Cycling,The North Face,349.35,572.98
+947,General Mills Pantry,Grocery,Pantry,General Mills,252.56,408.9
+948,Under Armour Yoga,Sports,Yoga,Under Armour,430.07,762.47
+949,Apple Headphones,Electronics,Headphones,Apple,358.79,494.32
+950,Under Armour Fitness Gear,Sports,Fitness Gear,Under Armour,378.62,555.39
+951,Maybelline Makeup,Beauty,Makeup,Maybelline,173.63,316.48
+952,Herman Miller Beds,Furniture,Beds,Herman Miller,54.11,79.8
+953,Reebok Camping,Sports,Camping,Reebok,397.29,585.72
+954,Philips Lighting,Home & Kitchen,Lighting,Philips,279.85,429.38
+955,Columbia Yoga,Sports,Yoga,Columbia,227.13,291.01
+956,Oxford Self Help,Books,Self Help,Oxford,416.93,752.21
+957,Under Armour Fitness Gear,Sports,Fitness Gear,Under Armour,272.89,368.28
+958,Oxford Business,Books,Business,Oxford,334.59,619.52
+959,Philips Cookware,Home & Kitchen,Cookware,Philips,83.45,108.95
+960,HarperCollins Technology,Books,Technology,HarperCollins,254.23,460.05
+961,Coca-Cola Pantry,Grocery,Pantry,Coca-Cola,394.64,634.13
+962,Levi's Jeans,Apparel,Jeans,Levi's,88.62,125.74
+963,Oxford Business,Books,Business,Oxford,291.48,414.94
+964,Herman Miller Office Chairs,Furniture,Office Chairs,Herman Miller,256.04,449.32
+965,Sony Smartwatches,Electronics,Smartwatches,Sony,44.33,77.92
+966,Levi's T-Shirts,Apparel,T-Shirts,Levi's,221.61,330.36
+967,Hamilton Beach Cookware,Home & Kitchen,Cookware,Hamilton Beach,50.42,73.08
+968,Cuisinart Cookware,Home & Kitchen,Cookware,Cuisinart,305.11,466.56
+969,Columbia Cycling,Sports,Cycling,Columbia,236.67,394.92
+970,General Mills Organic,Grocery,Organic,General Mills,204.66,302.45
+971,Oxford Fiction,Books,Fiction,Oxford,16.28,23.8
+972,The North Face Cycling,Sports,Cycling,The North Face,106.41,185.98
+973,Kellogg's Pantry,Grocery,Pantry,Kellogg's,156.64,237.6
+974,Philips Coffee Makers,Home & Kitchen,Coffee Makers,Philips,374.89,533.34
+975,Dell Smartwatches,Electronics,Smartwatches,Dell,426.4,725.33
+976,The North Face Fitness Gear,Sports,Fitness Gear,The North Face,101.05,165.31
+977,Kellogg's Snacks,Grocery,Snacks,Kellogg's,301.48,398.36
+978,Oxford Technology,Books,Technology,Oxford,209.05,292.39
+979,Columbia Camping,Sports,Camping,Columbia,301.14,536.67
+980,Columbia Yoga,Sports,Yoga,Columbia,84.44,157.28
+981,General Mills Organic,Grocery,Organic,General Mills,120.52,168.14
+982,The North Face Yoga,Sports,Yoga,The North Face,50.09,80.0
+983,HarperCollins Business,Books,Business,HarperCollins,281.85,409.85
+984,The Body Shop Perfume,Beauty,Perfume,The Body Shop,435.3,643.02
+985,Dell Headphones,Electronics,Headphones,Dell,338.1,488.86
+986,Kellogg's Organic,Grocery,Organic,Kellogg's,296.9,448.79
+987,Philips Cookware,Home & Kitchen,Cookware,Philips,351.3,532.87
+988,The Body Shop Perfume,Beauty,Perfume,The Body Shop,204.27,295.25
+989,Coca-Cola Snacks,Grocery,Snacks,Coca-Cola,185.0,302.55
+990,Coca-Cola Snacks,Grocery,Snacks,Coca-Cola,330.45,518.89
+991,Coca-Cola Beverages,Grocery,Beverages,Coca-Cola,63.02,93.08
+992,Penguin Technology,Books,Technology,Penguin,237.05,329.71
+993,Reebok Camping,Sports,Camping,Reebok,24.39,37.8
+994,L'Oréal Makeup,Beauty,Makeup,L'Oréal,16.53,25.61
+995,Apple Laptops,Electronics,Laptops,Apple,201.74,256.8
+996,Ashley Beds,Furniture,Beds,Ashley,261.98,410.73
+997,Ashley Tables,Furniture,Tables,Ashley,146.71,192.72
+998,Hamilton Beach Blenders,Home & Kitchen,Blenders,Hamilton Beach,263.61,463.26
+999,Herman Miller Beds,Furniture,Beds,Herman Miller,307.17,454.43
+1000,Nivea Makeup,Beauty,Makeup,Nivea,449.94,670.05
+1001,Penguin Business,Books,Business,Penguin,224.16,346.42
+1002,Hamilton Beach Coffee Makers,Home & Kitchen,Coffee Makers,Hamilton Beach,352.36,661.93
+1003,L'Oréal Haircare,Beauty,Haircare,L'Oréal,340.95,561.84
+1004,Adidas Jackets,Apparel,Jackets,Adidas,28.83,44.81
+1005,Reebok Cycling,Sports,Cycling,Reebok,288.78,544.1
+1006,Nivea Makeup,Beauty,Makeup,Nivea,384.17,710.67
+1007,Oxford Business,Books,Business,Oxford,203.2,362.33
+1008,Zara Jackets,Apparel,Jackets,Zara,433.76,597.47
+1009,Dell Laptops,Electronics,Laptops,Dell,305.71,427.51
+1010,McGraw-Hill Business,Books,Business,McGraw-Hill,255.84,345.3
+1011,Sony Smartphones,Electronics,Smartphones,Sony,88.21,167.12
+1012,Herman Miller Tables,Furniture,Tables,Herman Miller,365.92,682.4
+1013,Zara Jeans,Apparel,Jeans,Zara,389.88,619.91
+1014,IKEA Office Chairs,Furniture,Office Chairs,IKEA,366.13,617.64
+1015,L'Oréal Perfume,Beauty,Perfume,L'Oréal,124.62,209.05
+1016,Oxford Self Help,Books,Self Help,Oxford,44.51,58.77
+1017,Coca-Cola Beverages,Grocery,Beverages,Coca-Cola,366.03,663.37
+1018,Herman Miller Storage,Furniture,Storage,Herman Miller,433.98,719.96
+1019,The North Face Yoga,Sports,Yoga,The North Face,317.43,434.1
+1020,McGraw-Hill Technology,Books,Technology,McGraw-Hill,416.64,550.42
+1021,Nike Jackets,Apparel,Jackets,Nike,102.51,189.53
+1022,The Body Shop Skincare,Beauty,Skincare,The Body Shop,71.82,99.4
+1023,Levi's Jeans,Apparel,Jeans,Levi's,378.18,650.27
+1024,The North Face Fitness Gear,Sports,Fitness Gear,The North Face,388.98,723.66
+1025,Columbia Yoga,Sports,Yoga,Columbia,81.29,151.6
+1026,Columbia Cycling,Sports,Cycling,Columbia,115.38,164.25
+1027,Apple Laptops,Electronics,Laptops,Apple,89.59,121.83
+1028,L'Oréal Makeup,Beauty,Makeup,L'Oréal,94.45,149.26
+1029,Herman Miller Storage,Furniture,Storage,Herman Miller,409.31,523.93
+1030,Dell Smartwatches,Electronics,Smartwatches,Dell,200.49,377.19
+1031,Nivea Makeup,Beauty,Makeup,Nivea,71.82,117.96
+1032,Dell Smartwatches,Electronics,Smartwatches,Dell,297.16,504.54
+1033,Adidas Sneakers,Apparel,Sneakers,Adidas,431.64,679.55
+1034,HP Headphones,Electronics,Headphones,HP,239.41,379.58
+1035,Apple Headphones,Electronics,Headphones,Apple,229.44,408.19
+1036,Maybelline Skincare,Beauty,Skincare,Maybelline,399.63,673.91
+1037,Ashley Storage,Furniture,Storage,Ashley,359.76,509.73
+1038,Ashley Beds,Furniture,Beds,Ashley,56.26,92.74
+1039,Ashley Office Chairs,Furniture,Office Chairs,Ashley,325.32,551.43
+1040,Nivea Skincare,Beauty,Skincare,Nivea,354.81,501.21
+1041,Apple Smartwatches,Electronics,Smartwatches,Apple,109.42,146.07
+1042,Nike Sneakers,Apparel,Sneakers,Nike,62.54,80.99
+1043,HarperCollins Fiction,Books,Fiction,HarperCollins,183.52,294.39
+1044,IKEA Beds,Furniture,Beds,IKEA,212.37,289.64
+1045,Penguin Self Help,Books,Self Help,Penguin,272.48,453.53
+1046,Ashley Tables,Furniture,Tables,Ashley,429.05,648.29
+1047,Samsung Smartphones,Electronics,Smartphones,Samsung,57.98,94.01
+1048,Sony Smartwatches,Electronics,Smartwatches,Sony,358.36,567.77
+1049,Cuisinart Coffee Makers,Home & Kitchen,Coffee Makers,Cuisinart,349.53,520.53
+1050,Maybelline Haircare,Beauty,Haircare,Maybelline,309.64,512.15
+1051,Levi's T-Shirts,Apparel,T-Shirts,Levi's,168.04,236.19
+1052,Oxford Fiction,Books,Fiction,Oxford,145.68,269.05
+1053,Ashley Tables,Furniture,Tables,Ashley,61.98,112.77
+1054,Nike Jackets,Apparel,Jackets,Nike,409.05,714.75
+1055,Cuisinart Coffee Makers,Home & Kitchen,Coffee Makers,Cuisinart,46.36,67.91
+1056,Nestlé Snacks,Grocery,Snacks,Nestlé,157.78,275.0
+1057,General Mills Snacks,Grocery,Snacks,General Mills,418.59,545.4
+1058,Nestlé Snacks,Grocery,Snacks,Nestlé,22.43,34.03
+1059,Coca-Cola Snacks,Grocery,Snacks,Coca-Cola,40.58,57.42
+1060,Ashley Office Chairs,Furniture,Office Chairs,Ashley,49.2,74.04
+1061,Maybelline Haircare,Beauty,Haircare,Maybelline,113.67,170.55
+1062,Reebok Fitness Gear,Sports,Fitness Gear,Reebok,345.67,522.8
+1063,Kellogg's Pantry,Grocery,Pantry,Kellogg's,12.15,17.4
+1064,Reebok Camping,Sports,Camping,Reebok,306.93,516.99
+1065,Nivea Skincare,Beauty,Skincare,Nivea,344.05,440.04
+1066,The Body Shop Perfume,Beauty,Perfume,The Body Shop,264.42,402.75
+1067,General Mills Organic,Grocery,Organic,General Mills,404.09,574.46
+1068,Penguin Fiction,Books,Fiction,Penguin,141.57,202.81
+1069,Dell Headphones,Electronics,Headphones,Dell,328.61,457.16
+1070,Puma T-Shirts,Apparel,T-Shirts,Puma,179.06,323.51
+1071,Reebok Cycling,Sports,Cycling,Reebok,30.75,50.32
+1072,Oxford Technology,Books,Technology,Oxford,190.79,253.04
+1073,Levi's T-Shirts,Apparel,T-Shirts,Levi's,429.39,697.54
+1074,Herman Miller Storage,Furniture,Storage,Herman Miller,168.03,283.61
+1075,McGraw-Hill Business,Books,Business,McGraw-Hill,211.91,335.37
+1076,Nestlé Beverages,Grocery,Beverages,Nestlé,179.23,291.21
+1077,The North Face Camping,Sports,Camping,The North Face,424.93,719.06
+1078,The Body Shop Skincare,Beauty,Skincare,The Body Shop,430.83,645.02
+1079,Penguin Business,Books,Business,Penguin,380.54,569.41
+1080,Philips Lighting,Home & Kitchen,Lighting,Philips,104.57,139.7
+1081,IKEA Beds,Furniture,Beds,IKEA,284.16,514.47
+1082,General Mills Pantry,Grocery,Pantry,General Mills,271.5,422.03
+1083,Maybelline Makeup,Beauty,Makeup,Maybelline,174.3,274.18
+1084,Philips Lighting,Home & Kitchen,Lighting,Philips,304.18,397.11
+1085,Coca-Cola Beverages,Grocery,Beverages,Coca-Cola,62.46,100.56
+1086,Home Depot Tables,Furniture,Tables,Home Depot,300.02,381.36
+1087,Cuisinart Cookware,Home & Kitchen,Cookware,Cuisinart,80.47,110.66
+1088,Maybelline Skincare,Beauty,Skincare,Maybelline,103.33,168.75
+1089,The Body Shop Haircare,Beauty,Haircare,The Body Shop,175.56,309.31
+1090,HP Smartwatches,Electronics,Smartwatches,HP,443.33,628.68
+1091,Nivea Skincare,Beauty,Skincare,Nivea,278.49,466.56
+1092,Nivea Haircare,Beauty,Haircare,Nivea,245.66,369.64
+1093,Philips Cookware,Home & Kitchen,Cookware,Philips,68.35,100.7
+1094,Kellogg's Snacks,Grocery,Snacks,Kellogg's,355.18,642.86
+1095,The North Face Camping,Sports,Camping,The North Face,134.97,210.72
+1096,Penguin Self Help,Books,Self Help,Penguin,59.47,96.71
+1097,Samsung Headphones,Electronics,Headphones,Samsung,168.05,315.26
+1098,Hamilton Beach Blenders,Home & Kitchen,Blenders,Hamilton Beach,117.43,180.68
+1099,The North Face Cycling,Sports,Cycling,The North Face,155.2,197.01
+1100,Herman Miller Beds,Furniture,Beds,Herman Miller,20.12,27.51
+1101,Maybelline Perfume,Beauty,Perfume,Maybelline,62.08,113.42
+1102,Kellogg's Snacks,Grocery,Snacks,Kellogg's,282.67,485.09
+1103,Oxford Business,Books,Business,Oxford,415.75,776.8
+1104,IKEA Lighting,Home & Kitchen,Lighting,IKEA,78.49,143.29
+1105,Kellogg's Beverages,Grocery,Beverages,Kellogg's,119.21,161.22
+1106,Reebok Camping,Sports,Camping,Reebok,84.77,151.0
+1107,Coca-Cola Pantry,Grocery,Pantry,Coca-Cola,140.78,215.06
+1108,Maybelline Perfume,Beauty,Perfume,Maybelline,247.52,390.9
+1109,Kellogg's Snacks,Grocery,Snacks,Kellogg's,151.29,258.11
+1110,Hamilton Beach Lighting,Home & Kitchen,Lighting,Hamilton Beach,157.61,205.14
+1111,Samsung Smartphones,Electronics,Smartphones,Samsung,330.94,554.81
+1112,Dell Laptops,Electronics,Laptops,Dell,167.5,249.29
+1113,Reebok Fitness Gear,Sports,Fitness Gear,Reebok,129.74,204.2
+1114,Philips Blenders,Home & Kitchen,Blenders,Philips,391.85,558.34
+1115,Herman Miller Tables,Furniture,Tables,Herman Miller,149.24,258.31
+1116,Adidas Jackets,Apparel,Jackets,Adidas,187.34,317.05
+1117,Coca-Cola Organic,Grocery,Organic,Coca-Cola,83.5,107.13
+1118,Herman Miller Office Chairs,Furniture,Office Chairs,Herman Miller,244.27,427.12
+1119,Columbia Cycling,Sports,Cycling,Columbia,13.92,26.15
+1120,Nestlé Beverages,Grocery,Beverages,Nestlé,312.45,434.46
+1121,Apple Smartwatches,Electronics,Smartwatches,Apple,359.66,651.66
+1122,HarperCollins Business,Books,Business,HarperCollins,109.27,165.09
+1123,Zara Jackets,Apparel,Jackets,Zara,159.27,271.94
+1124,Kellogg's Snacks,Grocery,Snacks,Kellogg's,169.32,291.15
+1125,Herman Miller Beds,Furniture,Beds,Herman Miller,303.83,385.26
+1126,Philips Cookware,Home & Kitchen,Cookware,Philips,260.58,333.55
+1127,Cuisinart Cookware,Home & Kitchen,Cookware,Cuisinart,113.32,193.58
+1128,Coca-Cola Snacks,Grocery,Snacks,Coca-Cola,262.3,472.97
+1129,Nestlé Organic,Grocery,Organic,Nestlé,270.28,355.97
+1130,Penguin Technology,Books,Technology,Penguin,42.18,75.82
+1131,Coca-Cola Snacks,Grocery,Snacks,Coca-Cola,273.88,515.67
+1132,General Mills Organic,Grocery,Organic,General Mills,141.8,256.44
+1133,The North Face Cycling,Sports,Cycling,The North Face,256.09,397.97
+1134,Maybelline Makeup,Beauty,Makeup,Maybelline,178.38,263.07
+1135,Nike Jeans,Apparel,Jeans,Nike,86.6,145.01
+1136,Nestlé Pantry,Grocery,Pantry,Nestlé,343.8,574.06
+1137,Nestlé Pantry,Grocery,Pantry,Nestlé,397.79,563.92
+1138,Maybelline Haircare,Beauty,Haircare,Maybelline,286.31,421.65
+1139,Reebok Yoga,Sports,Yoga,Reebok,80.84,152.26
+1140,Herman Miller Storage,Furniture,Storage,Herman Miller,56.76,104.3
+1141,Under Armour Cycling,Sports,Cycling,Under Armour,377.03,621.61
+1142,Sony Smartphones,Electronics,Smartphones,Sony,418.22,698.73
+1143,The North Face Cycling,Sports,Cycling,The North Face,216.14,391.58
+1144,Apple Laptops,Electronics,Laptops,Apple,258.89,325.21
+1145,Puma Sneakers,Apparel,Sneakers,Puma,221.45,345.6
+1146,Cuisinart Cookware,Home & Kitchen,Cookware,Cuisinart,187.24,318.58
+1147,Hamilton Beach Coffee Makers,Home & Kitchen,Coffee Makers,Hamilton Beach,123.67,166.95
+1148,Dell Smartphones,Electronics,Smartphones,Dell,353.6,495.08
+1149,Nike Jackets,Apparel,Jackets,Nike,411.27,695.54
+1150,Cuisinart Lighting,Home & Kitchen,Lighting,Cuisinart,56.06,95.97
+1151,Nestlé Beverages,Grocery,Beverages,Nestlé,183.03,337.22
+1152,The North Face Yoga,Sports,Yoga,The North Face,194.13,365.02
+1153,Apple Laptops,Electronics,Laptops,Apple,238.59,317.76
+1154,The Body Shop Perfume,Beauty,Perfume,The Body Shop,277.98,525.46
+1155,The North Face Yoga,Sports,Yoga,The North Face,80.3,130.4
+1156,Nivea Haircare,Beauty,Haircare,Nivea,310.5,572.11
+1157,Kellogg's Pantry,Grocery,Pantry,Kellogg's,442.46,624.74
+1158,Samsung Smartphones,Electronics,Smartphones,Samsung,198.62,366.12
+1159,Columbia Yoga,Sports,Yoga,Columbia,185.99,233.77
+1160,L'Oréal Perfume,Beauty,Perfume,L'Oréal,262.0,447.25
+1161,Sony Smartwatches,Electronics,Smartwatches,Sony,380.35,575.96
+1162,Columbia Camping,Sports,Camping,Columbia,207.61,325.49
+1163,McGraw-Hill Technology,Books,Technology,McGraw-Hill,299.13,384.12
+1164,Columbia Cycling,Sports,Cycling,Columbia,63.22,104.47
+1165,IKEA Blenders,Home & Kitchen,Blenders,IKEA,203.75,302.85
+1166,Columbia Cycling,Sports,Cycling,Columbia,143.15,200.45
+1167,Ashley Office Chairs,Furniture,Office Chairs,Ashley,149.2,207.06
+1168,Cuisinart Cookware,Home & Kitchen,Cookware,Cuisinart,234.92,378.85
+1169,Nivea Haircare,Beauty,Haircare,Nivea,95.57,170.85
+1170,Adidas Jeans,Apparel,Jeans,Adidas,16.7,26.1
+1171,Columbia Camping,Sports,Camping,Columbia,286.05,513.42
+1172,Maybelline Skincare,Beauty,Skincare,Maybelline,443.71,676.66
+1173,Adidas Jeans,Apparel,Jeans,Adidas,137.56,214.48
+1174,The North Face Fitness Gear,Sports,Fitness Gear,The North Face,92.37,164.63
+1175,Cuisinart Blenders,Home & Kitchen,Blenders,Cuisinart,109.73,140.36
+1176,Nike Sneakers,Apparel,Sneakers,Nike,63.48,113.25
+1177,Penguin Fiction,Books,Fiction,Penguin,223.46,292.36
+1178,Oxford Technology,Books,Technology,Oxford,31.93,52.11
+1179,The North Face Fitness Gear,Sports,Fitness Gear,The North Face,75.13,137.64
+1180,Reebok Camping,Sports,Camping,Reebok,143.05,186.13
+1181,Hamilton Beach Cookware,Home & Kitchen,Cookware,Hamilton Beach,386.29,515.9
+1182,Nivea Skincare,Beauty,Skincare,Nivea,348.65,452.89
+1183,Puma Jeans,Apparel,Jeans,Puma,407.31,601.61
+1184,The Body Shop Haircare,Beauty,Haircare,The Body Shop,419.77,790.5
+1185,Coca-Cola Snacks,Grocery,Snacks,Coca-Cola,313.87,567.45
+1186,Oxford Technology,Books,Technology,Oxford,427.63,783.07
+1187,Home Depot Beds,Furniture,Beds,Home Depot,84.77,134.34
+1188,IKEA Cookware,Home & Kitchen,Cookware,IKEA,116.75,209.68
+1189,Herman Miller Office Chairs,Furniture,Office Chairs,Herman Miller,67.28,121.36
+1190,HarperCollins Business,Books,Business,HarperCollins,147.65,185.45
+1191,Dell Smartwatches,Electronics,Smartwatches,Dell,423.28,615.12
+1192,Under Armour Cycling,Sports,Cycling,Under Armour,146.96,237.42
+1193,Herman Miller Storage,Furniture,Storage,Herman Miller,271.28,420.31
+1194,Adidas Jackets,Apparel,Jackets,Adidas,311.14,529.02
+1195,IKEA Office Chairs,Furniture,Office Chairs,IKEA,337.36,551.7
+1196,Nike T-Shirts,Apparel,T-Shirts,Nike,413.08,721.83
+1197,IKEA Office Chairs,Furniture,Office Chairs,IKEA,331.84,544.2
+1198,Nestlé Snacks,Grocery,Snacks,Nestlé,24.91,44.08
+1199,Herman Miller Office Chairs,Furniture,Office Chairs,Herman Miller,422.72,680.86
+1200,Zara Sneakers,Apparel,Sneakers,Zara,217.12,347.0
+1201,McGraw-Hill Fiction,Books,Fiction,McGraw-Hill,420.21,779.54
+1202,Apple Headphones,Electronics,Headphones,Apple,300.09,449.59
+1203,Herman Miller Tables,Furniture,Tables,Herman Miller,219.56,349.23
+1204,Samsung Smartwatches,Electronics,Smartwatches,Samsung,323.82,437.74
+1205,Sony Laptops,Electronics,Laptops,Sony,205.76,341.76
+1206,Coca-Cola Beverages,Grocery,Beverages,Coca-Cola,193.63,244.27
+1207,Maybelline Skincare,Beauty,Skincare,Maybelline,29.97,45.26
+1208,Kellogg's Organic,Grocery,Organic,Kellogg's,291.56,430.15
+1209,Reebok Cycling,Sports,Cycling,Reebok,211.96,275.89
+1210,Ashley Beds,Furniture,Beds,Ashley,257.42,479.7
+1211,Herman Miller Beds,Furniture,Beds,Herman Miller,172.68,313.32
+1212,Penguin Business,Books,Business,Penguin,45.13,65.34
+1213,Ashley Office Chairs,Furniture,Office Chairs,Ashley,303.63,536.56
+1214,Ashley Tables,Furniture,Tables,Ashley,118.03,205.12
+1215,Samsung Smartwatches,Electronics,Smartwatches,Samsung,268.15,360.73
+1216,Sony Smartphones,Electronics,Smartphones,Sony,241.93,453.59
+1217,Home Depot Storage,Furniture,Storage,Home Depot,114.18,177.59
+1218,Nestlé Pantry,Grocery,Pantry,Nestlé,16.15,22.29
+1219,Herman Miller Beds,Furniture,Beds,Herman Miller,55.85,98.23
+1220,Ashley Office Chairs,Furniture,Office Chairs,Ashley,133.16,208.04
+1221,Philips Blenders,Home & Kitchen,Blenders,Philips,71.46,120.2
+1222,Hamilton Beach Cookware,Home & Kitchen,Cookware,Hamilton Beach,156.96,198.63
+1223,Sony Headphones,Electronics,Headphones,Sony,268.72,341.38
+1224,HP Smartphones,Electronics,Smartphones,HP,382.21,577.5
+1225,General Mills Beverages,Grocery,Beverages,General Mills,67.72,101.27
+1226,IKEA Tables,Furniture,Tables,IKEA,97.37,171.94
+1227,Columbia Cycling,Sports,Cycling,Columbia,349.42,450.27
+1228,Sony Laptops,Electronics,Laptops,Sony,106.74,144.34
+1229,Under Armour Cycling,Sports,Cycling,Under Armour,225.34,424.29
+1230,Reebok Fitness Gear,Sports,Fitness Gear,Reebok,446.28,722.15
+1231,Ashley Storage,Furniture,Storage,Ashley,190.68,286.38
+1232,Coca-Cola Beverages,Grocery,Beverages,Coca-Cola,52.1,85.63
+1233,Home Depot Tables,Furniture,Tables,Home Depot,156.88,242.23
+1234,Penguin Business,Books,Business,Penguin,9.85,13.13
+1235,Samsung Smartphones,Electronics,Smartphones,Samsung,404.31,580.8
+1236,Oxford Business,Books,Business,Oxford,207.61,373.95
+1237,Puma Jeans,Apparel,Jeans,Puma,42.84,63.82
+1238,Apple Headphones,Electronics,Headphones,Apple,415.98,750.03
+1239,Hamilton Beach Blenders,Home & Kitchen,Blenders,Hamilton Beach,38.7,58.5
+1240,Samsung Laptops,Electronics,Laptops,Samsung,104.14,138.78
+1241,Reebok Camping,Sports,Camping,Reebok,288.62,367.09
+1242,Herman Miller Tables,Furniture,Tables,Herman Miller,44.64,59.88
+1243,Ashley Storage,Furniture,Storage,Ashley,141.81,191.58
+1244,Hamilton Beach Coffee Makers,Home & Kitchen,Coffee Makers,Hamilton Beach,314.78,424.0
+1245,IKEA Tables,Furniture,Tables,IKEA,115.99,179.78
+1246,Coca-Cola Snacks,Grocery,Snacks,Coca-Cola,170.21,237.81
+1247,Zara T-Shirts,Apparel,T-Shirts,Zara,21.95,29.61
+1248,Ashley Office Chairs,Furniture,Office Chairs,Ashley,356.29,585.31
+1249,L'Oréal Makeup,Beauty,Makeup,L'Oréal,177.39,224.56
+1250,Kellogg's Snacks,Grocery,Snacks,Kellogg's,375.22,667.7
+1251,IKEA Cookware,Home & Kitchen,Cookware,IKEA,430.73,727.83
+1252,IKEA Cookware,Home & Kitchen,Cookware,IKEA,188.87,303.88
+1253,L'Oréal Haircare,Beauty,Haircare,L'Oréal,436.22,607.78
+1254,Nike Jackets,Apparel,Jackets,Nike,95.52,123.73
+1255,Zara T-Shirts,Apparel,T-Shirts,Zara,288.0,418.42
+1256,HarperCollins Fiction,Books,Fiction,HarperCollins,77.2,128.42
+1257,Coca-Cola Snacks,Grocery,Snacks,Coca-Cola,145.82,185.93
+1258,Penguin Business,Books,Business,Penguin,261.06,372.97
+1259,Dell Smartwatches,Electronics,Smartwatches,Dell,52.24,87.73
+1260,Kellogg's Beverages,Grocery,Beverages,Kellogg's,17.63,23.24
+1261,McGraw-Hill Business,Books,Business,McGraw-Hill,147.1,195.84
+1262,Hamilton Beach Lighting,Home & Kitchen,Lighting,Hamilton Beach,300.34,467.65
+1263,Reebok Fitness Gear,Sports,Fitness Gear,Reebok,328.73,416.75
+1264,The Body Shop Makeup,Beauty,Makeup,The Body Shop,122.16,202.52
+1265,Nestlé Snacks,Grocery,Snacks,Nestlé,117.14,154.54
+1266,The Body Shop Makeup,Beauty,Makeup,The Body Shop,47.32,84.24
+1267,IKEA Storage,Furniture,Storage,IKEA,9.9,14.85
+1268,Nivea Perfume,Beauty,Perfume,Nivea,343.51,530.07
+1269,L'Oréal Skincare,Beauty,Skincare,L'Oréal,161.68,299.36
+1270,IKEA Tables,Furniture,Tables,IKEA,310.97,396.03
+1271,Sony Smartwatches,Electronics,Smartwatches,Sony,138.53,244.01
+1272,Cuisinart Cookware,Home & Kitchen,Cookware,Cuisinart,183.1,275.11
+1273,Under Armour Fitness Gear,Sports,Fitness Gear,Under Armour,132.16,190.16
+1274,Ashley Beds,Furniture,Beds,Ashley,395.55,591.77
+1275,Under Armour Camping,Sports,Camping,Under Armour,214.55,393.45
+1276,L'Oréal Makeup,Beauty,Makeup,L'Oréal,19.21,24.68
+1277,Kellogg's Pantry,Grocery,Pantry,Kellogg's,341.04,524.84
+1278,The Body Shop Makeup,Beauty,Makeup,The Body Shop,261.76,379.93
+1279,L'Oréal Perfume,Beauty,Perfume,L'Oréal,204.31,269.1
+1280,Nike Sneakers,Apparel,Sneakers,Nike,261.59,456.02
+1281,Sony Laptops,Electronics,Laptops,Sony,280.31,381.4
+1282,Puma Jackets,Apparel,Jackets,Puma,137.83,256.93
+1283,Oxford Technology,Books,Technology,Oxford,205.9,287.82
+1284,Nivea Haircare,Beauty,Haircare,Nivea,443.34,820.91
+1285,HarperCollins Self Help,Books,Self Help,HarperCollins,258.86,341.9
+1286,Samsung Smartphones,Electronics,Smartphones,Samsung,167.21,307.58
+1287,HP Headphones,Electronics,Headphones,HP,315.07,513.78
+1288,IKEA Lighting,Home & Kitchen,Lighting,IKEA,441.14,612.91
+1289,Herman Miller Office Chairs,Furniture,Office Chairs,Herman Miller,294.24,455.08
+1290,Adidas Sneakers,Apparel,Sneakers,Adidas,433.0,785.85
+1291,Ashley Tables,Furniture,Tables,Ashley,231.9,398.05
+1292,Hamilton Beach Coffee Makers,Home & Kitchen,Coffee Makers,Hamilton Beach,381.84,570.65
+1293,HarperCollins Self Help,Books,Self Help,HarperCollins,390.66,655.63
+1294,IKEA Beds,Furniture,Beds,IKEA,123.26,160.34
+1295,Maybelline Haircare,Beauty,Haircare,Maybelline,357.64,655.0
+1296,General Mills Pantry,Grocery,Pantry,General Mills,422.25,645.95
+1297,Penguin Technology,Books,Technology,Penguin,219.14,306.54
+1298,HarperCollins Business,Books,Business,HarperCollins,60.35,103.57
+1299,Ashley Tables,Furniture,Tables,Ashley,18.83,32.07
+1300,The Body Shop Haircare,Beauty,Haircare,The Body Shop,181.77,274.55
+1301,Kellogg's Snacks,Grocery,Snacks,Kellogg's,422.89,710.75
+1302,Oxford Technology,Books,Technology,Oxford,10.17,18.49
+1303,Maybelline Haircare,Beauty,Haircare,Maybelline,218.14,391.77
+1304,Levi's Sneakers,Apparel,Sneakers,Levi's,429.56,699.79
+1305,Hamilton Beach Cookware,Home & Kitchen,Cookware,Hamilton Beach,63.76,114.25
+1306,Apple Headphones,Electronics,Headphones,Apple,282.54,385.06
+1307,Apple Laptops,Electronics,Laptops,Apple,302.73,532.64
+1308,Nike T-Shirts,Apparel,T-Shirts,Nike,369.55,563.82
+1309,Herman Miller Office Chairs,Furniture,Office Chairs,Herman Miller,93.1,131.98
+1310,Columbia Fitness Gear,Sports,Fitness Gear,Columbia,426.82,770.85
+1311,HP Laptops,Electronics,Laptops,HP,234.3,392.65
+1312,Nivea Haircare,Beauty,Haircare,Nivea,375.84,622.36
+1313,Home Depot Beds,Furniture,Beds,Home Depot,94.92,176.16
+1314,Puma T-Shirts,Apparel,T-Shirts,Puma,302.07,481.5
+1315,Nestlé Pantry,Grocery,Pantry,Nestlé,285.63,433.66
+1316,Oxford Technology,Books,Technology,Oxford,39.03,52.3
+1317,Adidas Jeans,Apparel,Jeans,Adidas,17.28,24.0
+1318,Puma Sneakers,Apparel,Sneakers,Puma,61.73,92.59
+1319,Maybelline Skincare,Beauty,Skincare,Maybelline,91.8,130.37
+1320,Zara Sneakers,Apparel,Sneakers,Zara,113.52,179.29
+1321,Oxford Fiction,Books,Fiction,Oxford,382.65,586.39
+1322,Samsung Smartphones,Electronics,Smartphones,Samsung,107.6,174.88
+1323,Adidas Jeans,Apparel,Jeans,Adidas,440.06,590.1
+1324,IKEA Lighting,Home & Kitchen,Lighting,IKEA,410.89,560.3
+1325,The Body Shop Makeup,Beauty,Makeup,The Body Shop,275.42,456.1
+1326,HarperCollins Self Help,Books,Self Help,HarperCollins,146.36,269.24
+1327,Ashley Storage,Furniture,Storage,Ashley,141.17,224.2
+1328,Nivea Makeup,Beauty,Makeup,Nivea,232.22,421.91
+1329,Puma T-Shirts,Apparel,T-Shirts,Puma,354.15,493.92
+1330,Sony Smartwatches,Electronics,Smartwatches,Sony,18.74,32.04
+1331,HP Headphones,Electronics,Headphones,HP,228.86,298.75
+1332,McGraw-Hill Technology,Books,Technology,McGraw-Hill,270.47,454.11
+1333,Samsung Smartwatches,Electronics,Smartwatches,Samsung,352.76,562.62
+1334,Sony Smartphones,Electronics,Smartphones,Sony,263.09,446.53
+1335,Dell Headphones,Electronics,Headphones,Dell,429.54,667.58
+1336,Adidas Sneakers,Apparel,Sneakers,Adidas,399.76,750.87
+1337,Home Depot Office Chairs,Furniture,Office Chairs,Home Depot,72.42,105.78
+1338,Under Armour Fitness Gear,Sports,Fitness Gear,Under Armour,85.44,124.54
+1339,Nestlé Pantry,Grocery,Pantry,Nestlé,326.9,614.77
+1340,Nivea Haircare,Beauty,Haircare,Nivea,384.9,560.15
+1341,HarperCollins Fiction,Books,Fiction,HarperCollins,120.65,186.22
+1342,Nike T-Shirts,Apparel,T-Shirts,Nike,219.93,305.87
+1343,IKEA Beds,Furniture,Beds,IKEA,104.54,166.53
+1344,IKEA Cookware,Home & Kitchen,Cookware,IKEA,431.37,669.04
+1345,IKEA Office Chairs,Furniture,Office Chairs,IKEA,78.86,147.17
+1346,Columbia Cycling,Sports,Cycling,Columbia,99.93,176.65
+1347,Dell Headphones,Electronics,Headphones,Dell,430.66,547.3
+1348,Hamilton Beach Coffee Makers,Home & Kitchen,Coffee Makers,Hamilton Beach,447.45,721.78
+1349,Nestlé Beverages,Grocery,Beverages,Nestlé,361.32,460.88
+1350,Kellogg's Beverages,Grocery,Beverages,Kellogg's,83.92,128.98
+1351,Ashley Storage,Furniture,Storage,Ashley,248.79,335.14
+1352,Samsung Smartwatches,Electronics,Smartwatches,Samsung,10.91,18.01
+1353,Samsung Headphones,Electronics,Headphones,Samsung,248.79,351.96
+1354,Adidas Sneakers,Apparel,Sneakers,Adidas,224.61,382.7
+1355,The Body Shop Makeup,Beauty,Makeup,The Body Shop,37.27,61.72
+1356,McGraw-Hill Technology,Books,Technology,McGraw-Hill,48.39,82.8
+1357,Apple Headphones,Electronics,Headphones,Apple,22.3,29.54
+1358,Columbia Camping,Sports,Camping,Columbia,64.94,118.2
+1359,L'Oréal Skincare,Beauty,Skincare,L'Oréal,100.73,126.62
+1360,Nestlé Beverages,Grocery,Beverages,Nestlé,114.36,145.8
+1361,Maybelline Skincare,Beauty,Skincare,Maybelline,303.99,514.9
+1362,Reebok Cycling,Sports,Cycling,Reebok,154.26,213.35
+1363,Zara Sneakers,Apparel,Sneakers,Zara,70.56,132.08
+1364,Dell Laptops,Electronics,Laptops,Dell,321.58,448.19
+1365,Herman Miller Beds,Furniture,Beds,Herman Miller,377.58,587.63
+1366,Columbia Fitness Gear,Sports,Fitness Gear,Columbia,99.2,124.09
+1367,McGraw-Hill Technology,Books,Technology,McGraw-Hill,36.41,45.96
+1368,Levi's Sneakers,Apparel,Sneakers,Levi's,124.65,193.43
+1369,Sony Headphones,Electronics,Headphones,Sony,356.64,522.6
+1370,Sony Laptops,Electronics,Laptops,Sony,330.16,433.08
+1371,Home Depot Storage,Furniture,Storage,Home Depot,264.41,401.47
+1372,Cuisinart Blenders,Home & Kitchen,Blenders,Cuisinart,138.71,184.12
+1373,Apple Headphones,Electronics,Headphones,Apple,297.16,557.71
+1374,IKEA Beds,Furniture,Beds,IKEA,331.02,580.06
+1375,Adidas Jackets,Apparel,Jackets,Adidas,321.09,479.1
+1376,Maybelline Perfume,Beauty,Perfume,Maybelline,300.01,566.04
+1377,HP Headphones,Electronics,Headphones,HP,378.15,520.15
+1378,Coca-Cola Pantry,Grocery,Pantry,Coca-Cola,111.88,206.84
+1379,Dell Headphones,Electronics,Headphones,Dell,447.82,610.53
+1380,McGraw-Hill Self Help,Books,Self Help,McGraw-Hill,28.65,37.8
+1381,Adidas Jackets,Apparel,Jackets,Adidas,369.15,538.06
+1382,Herman Miller Tables,Furniture,Tables,Herman Miller,204.83,328.37
+1383,Philips Lighting,Home & Kitchen,Lighting,Philips,105.7,199.67
+1384,Columbia Fitness Gear,Sports,Fitness Gear,Columbia,16.78,30.88
+1385,Oxford Fiction,Books,Fiction,Oxford,60.04,96.26
+1386,Adidas Jackets,Apparel,Jackets,Adidas,86.72,164.3
+1387,The Body Shop Haircare,Beauty,Haircare,The Body Shop,432.15,755.96
+1388,Penguin Self Help,Books,Self Help,Penguin,152.09,268.55
+1389,Ashley Beds,Furniture,Beds,Ashley,204.65,335.57
+1390,Adidas T-Shirts,Apparel,T-Shirts,Adidas,355.08,672.21
+1391,The Body Shop Skincare,Beauty,Skincare,The Body Shop,343.3,533.5
+1392,Hamilton Beach Lighting,Home & Kitchen,Lighting,Hamilton Beach,151.71,275.23
+1393,Levi's T-Shirts,Apparel,T-Shirts,Levi's,8.25,13.37
+1394,Penguin Business,Books,Business,Penguin,360.71,476.45
+1395,HarperCollins Self Help,Books,Self Help,HarperCollins,59.4,82.17
+1396,IKEA Beds,Furniture,Beds,IKEA,11.43,18.11
+1397,Reebok Yoga,Sports,Yoga,Reebok,308.9,400.25
+1398,Nivea Skincare,Beauty,Skincare,Nivea,132.1,242.62
+1399,Zara Jeans,Apparel,Jeans,Zara,275.1,458.15
+1400,Philips Lighting,Home & Kitchen,Lighting,Philips,287.96,533.84
+1401,Home Depot Office Chairs,Furniture,Office Chairs,Home Depot,101.37,171.3
+1402,McGraw-Hill Self Help,Books,Self Help,McGraw-Hill,332.38,623.58
+1403,Ashley Office Chairs,Furniture,Office Chairs,Ashley,350.97,659.81
+1404,Nestlé Pantry,Grocery,Pantry,Nestlé,30.61,56.36
+1405,Dell Laptops,Electronics,Laptops,Dell,112.85,184.15
+1406,The North Face Camping,Sports,Camping,The North Face,212.45,389.94
+1407,The North Face Camping,Sports,Camping,The North Face,56.76,106.48
+1408,Nestlé Pantry,Grocery,Pantry,Nestlé,336.77,450.61
+1409,HarperCollins Technology,Books,Technology,HarperCollins,139.59,215.49
+1410,Oxford Fiction,Books,Fiction,Oxford,21.7,38.41
+1411,The North Face Cycling,Sports,Cycling,The North Face,264.24,488.25
+1412,L'Oréal Haircare,Beauty,Haircare,L'Oréal,212.23,348.88
+1413,Ashley Storage,Furniture,Storage,Ashley,207.09,360.67
+1414,General Mills Organic,Grocery,Organic,General Mills,302.37,534.68
+1415,Levi's Sneakers,Apparel,Sneakers,Levi's,240.6,456.51
+1416,L'Oréal Haircare,Beauty,Haircare,L'Oréal,224.05,419.18
+1417,Nivea Skincare,Beauty,Skincare,Nivea,296.25,389.16
+1418,General Mills Pantry,Grocery,Pantry,General Mills,49.51,91.53
+1419,L'Oréal Haircare,Beauty,Haircare,L'Oréal,291.73,365.16
+1420,Maybelline Makeup,Beauty,Makeup,Maybelline,73.69,101.57
+1421,Penguin Technology,Books,Technology,Penguin,112.44,154.37
+1422,McGraw-Hill Self Help,Books,Self Help,McGraw-Hill,309.5,395.57
+1423,Philips Coffee Makers,Home & Kitchen,Coffee Makers,Philips,346.12,649.08
+1424,Home Depot Storage,Furniture,Storage,Home Depot,78.11,109.72
+1425,McGraw-Hill Fiction,Books,Fiction,McGraw-Hill,283.4,382.96
+1426,Samsung Smartphones,Electronics,Smartphones,Samsung,436.11,614.78
+1427,Kellogg's Pantry,Grocery,Pantry,Kellogg's,137.07,241.92
+1428,HarperCollins Fiction,Books,Fiction,HarperCollins,321.98,468.18
+1429,Penguin Business,Books,Business,Penguin,411.66,554.39
+1430,Apple Smartwatches,Electronics,Smartwatches,Apple,215.86,280.16
+1431,Ashley Storage,Furniture,Storage,Ashley,422.16,745.29
+1432,Reebok Yoga,Sports,Yoga,Reebok,57.13,77.36
+1433,Maybelline Skincare,Beauty,Skincare,Maybelline,219.1,378.18
+1434,Sony Smartwatches,Electronics,Smartwatches,Sony,21.11,36.47
+1435,Adidas Jeans,Apparel,Jeans,Adidas,392.23,721.36
+1436,The Body Shop Skincare,Beauty,Skincare,The Body Shop,178.7,256.28
+1437,Penguin Self Help,Books,Self Help,Penguin,422.07,629.36
+1438,McGraw-Hill Technology,Books,Technology,McGraw-Hill,30.57,57.48
+1439,Nivea Haircare,Beauty,Haircare,Nivea,10.92,17.19
+1440,Columbia Cycling,Sports,Cycling,Columbia,293.61,460.18
+1441,The Body Shop Skincare,Beauty,Skincare,The Body Shop,307.84,467.05
+1442,Samsung Smartphones,Electronics,Smartphones,Samsung,184.94,276.5
+1443,Philips Lighting,Home & Kitchen,Lighting,Philips,89.21,151.27
+1444,IKEA Blenders,Home & Kitchen,Blenders,IKEA,173.54,254.96
+1445,Apple Smartwatches,Electronics,Smartwatches,Apple,210.4,345.81
+1446,IKEA Beds,Furniture,Beds,IKEA,413.62,535.07
+1447,HarperCollins Fiction,Books,Fiction,HarperCollins,25.09,34.74
+1448,The Body Shop Haircare,Beauty,Haircare,The Body Shop,278.33,430.61
+1449,Kellogg's Beverages,Grocery,Beverages,Kellogg's,177.02,305.05
+1450,Maybelline Perfume,Beauty,Perfume,Maybelline,267.97,445.6
+1451,Zara Jeans,Apparel,Jeans,Zara,414.58,729.28
+1452,Philips Blenders,Home & Kitchen,Blenders,Philips,383.74,535.63
+1453,Nestlé Snacks,Grocery,Snacks,Nestlé,84.61,128.75
+1454,Samsung Smartphones,Electronics,Smartphones,Samsung,233.82,391.42
+1455,Nestlé Organic,Grocery,Organic,Nestlé,208.68,268.19
+1456,Reebok Camping,Sports,Camping,Reebok,333.02,532.18
+1457,Nestlé Beverages,Grocery,Beverages,Nestlé,35.47,48.8
+1458,Philips Blenders,Home & Kitchen,Blenders,Philips,441.54,599.97
+1459,Sony Headphones,Electronics,Headphones,Sony,191.85,292.07
+1460,McGraw-Hill Self Help,Books,Self Help,McGraw-Hill,225.05,283.23
+1461,Herman Miller Office Chairs,Furniture,Office Chairs,Herman Miller,399.66,746.57
+1462,Coca-Cola Beverages,Grocery,Beverages,Coca-Cola,413.23,784.96
+1463,IKEA Cookware,Home & Kitchen,Cookware,IKEA,104.14,167.41
+1464,Reebok Yoga,Sports,Yoga,Reebok,249.98,399.62
+1465,Apple Smartwatches,Electronics,Smartwatches,Apple,366.22,624.18
+1466,The North Face Yoga,Sports,Yoga,The North Face,219.52,339.77
+1467,Apple Smartwatches,Electronics,Smartwatches,Apple,70.89,116.94
+1468,Coca-Cola Beverages,Grocery,Beverages,Coca-Cola,76.54,121.67
+1469,IKEA Coffee Makers,Home & Kitchen,Coffee Makers,IKEA,311.66,404.0
+1470,IKEA Storage,Furniture,Storage,IKEA,201.4,251.92
+1471,L'Oréal Makeup,Beauty,Makeup,L'Oréal,293.3,546.12
+1472,Dell Headphones,Electronics,Headphones,Dell,330.06,497.92
+1473,Apple Smartphones,Electronics,Smartphones,Apple,312.97,587.26
+1474,Ashley Beds,Furniture,Beds,Ashley,449.76,845.6
+1475,HarperCollins Fiction,Books,Fiction,HarperCollins,214.07,340.46
+1476,Puma Jeans,Apparel,Jeans,Puma,67.02,113.6
+1477,The Body Shop Haircare,Beauty,Haircare,The Body Shop,44.78,67.59
+1478,HP Laptops,Electronics,Laptops,HP,274.94,518.29
+1479,Reebok Fitness Gear,Sports,Fitness Gear,Reebok,9.22,15.73
+1480,General Mills Snacks,Grocery,Snacks,General Mills,222.77,408.55
+1481,Penguin Self Help,Books,Self Help,Penguin,219.96,367.72
+1482,Sony Smartwatches,Electronics,Smartwatches,Sony,33.73,47.12
+1483,Herman Miller Storage,Furniture,Storage,Herman Miller,271.92,419.97
+1484,IKEA Cookware,Home & Kitchen,Cookware,IKEA,44.79,57.55
+1485,Nike T-Shirts,Apparel,T-Shirts,Nike,417.46,676.67
+1486,Dell Laptops,Electronics,Laptops,Dell,30.54,40.28
+1487,HarperCollins Fiction,Books,Fiction,HarperCollins,13.22,16.94
+1488,Oxford Technology,Books,Technology,Oxford,80.25,140.09
+1489,L'Oréal Perfume,Beauty,Perfume,L'Oréal,44.2,83.69
+1490,Hamilton Beach Lighting,Home & Kitchen,Lighting,Hamilton Beach,407.77,719.25
+1491,General Mills Organic,Grocery,Organic,General Mills,306.1,512.74
+1492,Oxford Self Help,Books,Self Help,Oxford,150.01,272.06
+1493,Coca-Cola Organic,Grocery,Organic,Coca-Cola,375.49,510.12
+1494,Hamilton Beach Lighting,Home & Kitchen,Lighting,Hamilton Beach,303.68,412.32
+1495,Reebok Fitness Gear,Sports,Fitness Gear,Reebok,133.62,197.36
+1496,The Body Shop Makeup,Beauty,Makeup,The Body Shop,25.39,44.83
+1497,HarperCollins Fiction,Books,Fiction,HarperCollins,113.35,210.76
+1498,Nivea Makeup,Beauty,Makeup,Nivea,359.93,542.43
+1499,Kellogg's Pantry,Grocery,Pantry,Kellogg's,336.65,617.86
+1500,Sony Headphones,Electronics,Headphones,Sony,227.41,297.33
+1501,Kellogg's Organic,Grocery,Organic,Kellogg's,361.57,574.4
+1502,Ashley Office Chairs,Furniture,Office Chairs,Ashley,128.61,211.95
+1503,Sony Smartphones,Electronics,Smartphones,Sony,230.47,313.69
+1504,Dell Headphones,Electronics,Headphones,Dell,120.93,177.16
+1505,Home Depot Tables,Furniture,Tables,Home Depot,122.23,213.55
+1506,Oxford Self Help,Books,Self Help,Oxford,333.59,440.68
+1507,Nike T-Shirts,Apparel,T-Shirts,Nike,410.68,651.65
+1508,Levi's Jackets,Apparel,Jackets,Levi's,307.42,563.53
+1509,HarperCollins Self Help,Books,Self Help,HarperCollins,41.76,61.89
+1510,Home Depot Office Chairs,Furniture,Office Chairs,Home Depot,31.12,52.23
+1511,L'Oréal Haircare,Beauty,Haircare,L'Oréal,395.89,505.13
+1512,IKEA Coffee Makers,Home & Kitchen,Coffee Makers,IKEA,125.0,184.38
+1513,Kellogg's Beverages,Grocery,Beverages,Kellogg's,156.05,228.73
+1514,Philips Lighting,Home & Kitchen,Lighting,Philips,325.47,436.65
+1515,Levi's Jackets,Apparel,Jackets,Levi's,437.51,619.51
+1516,The North Face Yoga,Sports,Yoga,The North Face,178.88,257.86
+1517,L'Oréal Makeup,Beauty,Makeup,L'Oréal,220.95,354.84
+1518,Columbia Yoga,Sports,Yoga,Columbia,43.63,66.73
+1519,General Mills Beverages,Grocery,Beverages,General Mills,156.49,200.44
+1520,Columbia Camping,Sports,Camping,Columbia,282.7,518.21
+1521,Herman Miller Beds,Furniture,Beds,Herman Miller,281.9,444.62
+1522,General Mills Pantry,Grocery,Pantry,General Mills,154.14,220.61
+1523,The North Face Yoga,Sports,Yoga,The North Face,435.18,610.62
+1524,HP Laptops,Electronics,Laptops,HP,417.38,558.67
+1525,L'Oréal Makeup,Beauty,Makeup,L'Oréal,313.54,588.1
+1526,Herman Miller Tables,Furniture,Tables,Herman Miller,155.13,293.84
+1527,Nivea Haircare,Beauty,Haircare,Nivea,403.95,640.4
+1528,Samsung Laptops,Electronics,Laptops,Samsung,379.41,681.79
+1529,Reebok Camping,Sports,Camping,Reebok,274.99,419.16
+1530,Penguin Business,Books,Business,Penguin,415.14,537.79
+1531,Oxford Business,Books,Business,Oxford,68.16,91.06
+1532,Nivea Skincare,Beauty,Skincare,Nivea,20.47,31.16
+1533,The North Face Fitness Gear,Sports,Fitness Gear,The North Face,435.77,573.64
+1534,Samsung Smartphones,Electronics,Smartphones,Samsung,206.68,382.46
+1535,L'Oréal Perfume,Beauty,Perfume,L'Oréal,102.23,157.02
+1536,Philips Lighting,Home & Kitchen,Lighting,Philips,245.31,408.01
+1537,Hamilton Beach Cookware,Home & Kitchen,Cookware,Hamilton Beach,209.8,381.48
+1538,IKEA Tables,Furniture,Tables,IKEA,361.51,476.59
+1539,Zara Jeans,Apparel,Jeans,Zara,316.75,497.14
+1540,Philips Lighting,Home & Kitchen,Lighting,Philips,408.53,621.18
+1541,McGraw-Hill Technology,Books,Technology,McGraw-Hill,283.18,447.97
+1542,Home Depot Beds,Furniture,Beds,Home Depot,164.31,240.22
+1543,Under Armour Fitness Gear,Sports,Fitness Gear,Under Armour,81.04,146.31
+1544,Cuisinart Cookware,Home & Kitchen,Cookware,Cuisinart,41.6,56.63
+1545,IKEA Beds,Furniture,Beds,IKEA,410.81,597.92
+1546,The North Face Yoga,Sports,Yoga,The North Face,85.62,134.94
+1547,IKEA Cookware,Home & Kitchen,Cookware,IKEA,398.48,583.14
+1548,Apple Smartphones,Electronics,Smartphones,Apple,304.07,546.06
+1549,Philips Lighting,Home & Kitchen,Lighting,Philips,358.36,623.73
+1550,Cuisinart Coffee Makers,Home & Kitchen,Coffee Makers,Cuisinart,413.74,573.11
+1551,Herman Miller Beds,Furniture,Beds,Herman Miller,441.23,587.9
+1552,General Mills Pantry,Grocery,Pantry,General Mills,68.19,127.11
+1553,Oxford Self Help,Books,Self Help,Oxford,71.66,111.13
+1554,Home Depot Office Chairs,Furniture,Office Chairs,Home Depot,74.1,116.99
+1555,Nestlé Pantry,Grocery,Pantry,Nestlé,375.37,575.99
+1556,Levi's T-Shirts,Apparel,T-Shirts,Levi's,88.44,141.42
+1557,The Body Shop Haircare,Beauty,Haircare,The Body Shop,367.46,639.51
+1558,HarperCollins Business,Books,Business,HarperCollins,159.22,243.04
+1559,Nivea Perfume,Beauty,Perfume,Nivea,228.87,392.28
+1560,Sony Laptops,Electronics,Laptops,Sony,154.12,226.68
+1561,HarperCollins Business,Books,Business,HarperCollins,34.92,46.51
+1562,Nestlé Beverages,Grocery,Beverages,Nestlé,83.24,122.68
+1563,Coca-Cola Snacks,Grocery,Snacks,Coca-Cola,321.46,566.61
+1564,Sony Smartphones,Electronics,Smartphones,Sony,159.24,229.1
+1565,Herman Miller Tables,Furniture,Tables,Herman Miller,402.43,760.19
+1566,Apple Headphones,Electronics,Headphones,Apple,53.97,84.18
+1567,Zara Jackets,Apparel,Jackets,Zara,194.23,341.81
+1568,Reebok Yoga,Sports,Yoga,Reebok,110.92,166.84
+1569,Penguin Business,Books,Business,Penguin,139.28,261.49
+1570,Reebok Yoga,Sports,Yoga,Reebok,337.78,467.72
+1571,Cuisinart Blenders,Home & Kitchen,Blenders,Cuisinart,133.27,218.76
+1572,Oxford Business,Books,Business,Oxford,20.82,34.95
+1573,Home Depot Tables,Furniture,Tables,Home Depot,307.41,436.57
+1574,HarperCollins Technology,Books,Technology,HarperCollins,194.41,247.03
+1575,Ashley Office Chairs,Furniture,Office Chairs,Ashley,99.2,129.49
+1576,Samsung Smartphones,Electronics,Smartphones,Samsung,262.56,333.14
+1577,Zara Jeans,Apparel,Jeans,Zara,228.47,414.36
+1578,Home Depot Tables,Furniture,Tables,Home Depot,117.51,179.3
+1579,HP Headphones,Electronics,Headphones,HP,350.58,455.47
+1580,Sony Laptops,Electronics,Laptops,Sony,369.83,511.98
+1581,The North Face Cycling,Sports,Cycling,The North Face,186.44,235.62
+1582,Nestlé Pantry,Grocery,Pantry,Nestlé,234.08,362.71
+1583,McGraw-Hill Business,Books,Business,McGraw-Hill,276.8,464.76
+1584,McGraw-Hill Business,Books,Business,McGraw-Hill,164.23,258.09
+1585,McGraw-Hill Technology,Books,Technology,McGraw-Hill,19.23,28.32
+1586,Maybelline Makeup,Beauty,Makeup,Maybelline,256.91,426.6
+1587,Coca-Cola Snacks,Grocery,Snacks,Coca-Cola,235.16,427.75
+1588,Columbia Fitness Gear,Sports,Fitness Gear,Columbia,283.93,528.77
+1589,McGraw-Hill Self Help,Books,Self Help,McGraw-Hill,71.39,132.53
+1590,Kellogg's Beverages,Grocery,Beverages,Kellogg's,182.31,265.02
+1591,Nike Jeans,Apparel,Jeans,Nike,140.32,258.19
+1592,Coca-Cola Organic,Grocery,Organic,Coca-Cola,149.29,192.44
+1593,Maybelline Skincare,Beauty,Skincare,Maybelline,217.32,326.14
+1594,Columbia Yoga,Sports,Yoga,Columbia,19.37,33.41
+1595,Philips Cookware,Home & Kitchen,Cookware,Philips,91.34,157.44
+1596,L'Oréal Perfume,Beauty,Perfume,L'Oréal,355.31,614.54
+1597,Under Armour Camping,Sports,Camping,Under Armour,333.66,454.57
+1598,Maybelline Makeup,Beauty,Makeup,Maybelline,135.99,243.84
+1599,Apple Headphones,Electronics,Headphones,Apple,85.8,147.21
+1600,Samsung Headphones,Electronics,Headphones,Samsung,164.28,266.39
+1601,Sony Laptops,Electronics,Laptops,Sony,416.88,650.75
+1602,Columbia Fitness Gear,Sports,Fitness Gear,Columbia,361.81,606.4
+1603,Hamilton Beach Cookware,Home & Kitchen,Cookware,Hamilton Beach,187.73,245.2
+1604,Adidas T-Shirts,Apparel,T-Shirts,Adidas,361.56,626.1
+1605,The Body Shop Haircare,Beauty,Haircare,The Body Shop,217.06,299.84
+1606,Herman Miller Tables,Furniture,Tables,Herman Miller,196.96,299.46
+1607,Cuisinart Lighting,Home & Kitchen,Lighting,Cuisinart,136.34,181.81
+1608,Nike Jeans,Apparel,Jeans,Nike,349.79,578.03
+1609,Maybelline Skincare,Beauty,Skincare,Maybelline,25.43,36.58
+1610,Columbia Fitness Gear,Sports,Fitness Gear,Columbia,281.19,525.27
+1611,HP Laptops,Electronics,Laptops,HP,175.89,266.99
+1612,HarperCollins Self Help,Books,Self Help,HarperCollins,59.72,96.86
+1613,Apple Smartphones,Electronics,Smartphones,Apple,304.45,418.6
+1614,IKEA Tables,Furniture,Tables,IKEA,203.48,274.4
+1615,Herman Miller Beds,Furniture,Beds,Herman Miller,31.79,45.94
+1616,Nike Sneakers,Apparel,Sneakers,Nike,13.01,21.8
+1617,Zara T-Shirts,Apparel,T-Shirts,Zara,358.59,559.92
+1618,Apple Headphones,Electronics,Headphones,Apple,57.51,98.88
+1619,Cuisinart Blenders,Home & Kitchen,Blenders,Cuisinart,128.41,227.2
+1620,Penguin Business,Books,Business,Penguin,431.5,560.86
+1621,Coca-Cola Pantry,Grocery,Pantry,Coca-Cola,33.65,57.71
+1622,Nestlé Organic,Grocery,Organic,Nestlé,166.28,300.76
+1623,Nestlé Beverages,Grocery,Beverages,Nestlé,41.26,61.69
+1624,Nivea Skincare,Beauty,Skincare,Nivea,19.54,26.91
+1625,Kellogg's Snacks,Grocery,Snacks,Kellogg's,296.33,534.67
+1626,Dell Headphones,Electronics,Headphones,Dell,439.64,827.04
+1627,Maybelline Makeup,Beauty,Makeup,Maybelline,34.71,52.39
+1628,Kellogg's Snacks,Grocery,Snacks,Kellogg's,160.65,264.25
+1629,Herman Miller Beds,Furniture,Beds,Herman Miller,311.4,438.95
+1630,Cuisinart Coffee Makers,Home & Kitchen,Coffee Makers,Cuisinart,312.99,403.29
+1631,Coca-Cola Snacks,Grocery,Snacks,Coca-Cola,239.13,300.3
+1632,Apple Smartwatches,Electronics,Smartwatches,Apple,129.26,165.65
+1633,Home Depot Tables,Furniture,Tables,Home Depot,88.71,128.08
+1634,Sony Smartwatches,Electronics,Smartwatches,Sony,401.18,704.43
+1635,Columbia Camping,Sports,Camping,Columbia,283.39,474.17
+1636,The Body Shop Makeup,Beauty,Makeup,The Body Shop,273.1,342.3
+1637,Nestlé Beverages,Grocery,Beverages,Nestlé,239.87,438.5
+1638,Hamilton Beach Cookware,Home & Kitchen,Cookware,Hamilton Beach,336.27,498.17
+1639,Zara Jeans,Apparel,Jeans,Zara,348.03,637.32
+1640,Home Depot Office Chairs,Furniture,Office Chairs,Home Depot,414.35,657.82
+1641,IKEA Coffee Makers,Home & Kitchen,Coffee Makers,IKEA,227.06,366.59
+1642,Maybelline Makeup,Beauty,Makeup,Maybelline,183.2,295.99
+1643,Maybelline Perfume,Beauty,Perfume,Maybelline,243.09,309.0
+1644,The Body Shop Makeup,Beauty,Makeup,The Body Shop,202.03,320.68
+1645,Ashley Beds,Furniture,Beds,Ashley,236.63,409.31
+1646,Reebok Fitness Gear,Sports,Fitness Gear,Reebok,110.05,192.41
+1647,IKEA Blenders,Home & Kitchen,Blenders,IKEA,108.77,168.3
+1648,Oxford Self Help,Books,Self Help,Oxford,220.51,280.99
+1649,The North Face Camping,Sports,Camping,The North Face,10.15,13.37
+1650,Under Armour Camping,Sports,Camping,Under Armour,171.48,234.22
+1651,Adidas Jackets,Apparel,Jackets,Adidas,318.75,583.17
+1652,Zara Sneakers,Apparel,Sneakers,Zara,176.49,232.31
+1653,Home Depot Office Chairs,Furniture,Office Chairs,Home Depot,395.83,514.37
+1654,Philips Lighting,Home & Kitchen,Lighting,Philips,353.95,521.05
+1655,The North Face Yoga,Sports,Yoga,The North Face,410.12,559.42
+1656,Herman Miller Tables,Furniture,Tables,Herman Miller,231.9,328.39
+1657,Nivea Makeup,Beauty,Makeup,Nivea,47.56,67.7
+1658,Sony Smartphones,Electronics,Smartphones,Sony,395.76,668.77
+1659,McGraw-Hill Technology,Books,Technology,McGraw-Hill,382.64,566.39
+1660,IKEA Beds,Furniture,Beds,IKEA,11.92,22.59
+1661,Zara T-Shirts,Apparel,T-Shirts,Zara,430.23,717.75
+1662,IKEA Coffee Makers,Home & Kitchen,Coffee Makers,IKEA,350.74,656.48
+1663,Ashley Beds,Furniture,Beds,Ashley,311.65,529.43
+1664,General Mills Beverages,Grocery,Beverages,General Mills,360.65,505.14
+1665,McGraw-Hill Fiction,Books,Fiction,McGraw-Hill,378.28,628.0
+1666,Sony Smartphones,Electronics,Smartphones,Sony,20.98,35.99
+1667,Puma Sneakers,Apparel,Sneakers,Puma,22.65,29.98
+1668,The Body Shop Makeup,Beauty,Makeup,The Body Shop,386.41,672.3
+1669,Sony Smartphones,Electronics,Smartphones,Sony,368.78,611.6
+1670,Reebok Cycling,Sports,Cycling,Reebok,367.32,467.25
+1671,Herman Miller Tables,Furniture,Tables,Herman Miller,418.16,612.59
+1672,McGraw-Hill Fiction,Books,Fiction,McGraw-Hill,366.6,599.77
+1673,McGraw-Hill Technology,Books,Technology,McGraw-Hill,278.97,418.92
+1674,HarperCollins Technology,Books,Technology,HarperCollins,377.21,712.03
+1675,General Mills Organic,Grocery,Organic,General Mills,65.65,96.69
+1676,Apple Laptops,Electronics,Laptops,Apple,191.39,354.96
+1677,Adidas Sneakers,Apparel,Sneakers,Adidas,127.74,197.95
+1678,Columbia Camping,Sports,Camping,Columbia,111.53,188.29
+1679,Home Depot Tables,Furniture,Tables,Home Depot,371.9,567.02
+1680,Kellogg's Snacks,Grocery,Snacks,Kellogg's,31.44,48.39
+1681,Nestlé Snacks,Grocery,Snacks,Nestlé,309.92,512.89
+1682,Oxford Business,Books,Business,Oxford,428.8,741.6
+1683,The Body Shop Skincare,Beauty,Skincare,The Body Shop,394.29,692.3
+1684,Under Armour Camping,Sports,Camping,Under Armour,316.89,571.85
+1685,Hamilton Beach Coffee Makers,Home & Kitchen,Coffee Makers,Hamilton Beach,323.43,566.98
+1686,Nivea Perfume,Beauty,Perfume,Nivea,82.69,132.11
+1687,General Mills Organic,Grocery,Organic,General Mills,299.03,485.31
+1688,Nike Jeans,Apparel,Jeans,Nike,413.89,628.89
+1689,McGraw-Hill Business,Books,Business,McGraw-Hill,289.65,541.03
+1690,Kellogg's Snacks,Grocery,Snacks,Kellogg's,159.01,256.68
+1691,Nike Sneakers,Apparel,Sneakers,Nike,306.41,486.93
+1692,Under Armour Fitness Gear,Sports,Fitness Gear,Under Armour,223.54,363.24
+1693,Nike Sneakers,Apparel,Sneakers,Nike,41.62,77.27
+1694,Reebok Camping,Sports,Camping,Reebok,322.95,420.84
+1695,Nike Jeans,Apparel,Jeans,Nike,343.15,530.98
+1696,The North Face Cycling,Sports,Cycling,The North Face,393.94,617.76
+1697,HarperCollins Self Help,Books,Self Help,HarperCollins,227.69,391.41
+1698,General Mills Organic,Grocery,Organic,General Mills,210.65,271.05
+1699,Puma Jeans,Apparel,Jeans,Puma,115.07,168.84
+1700,Nike Jeans,Apparel,Jeans,Nike,339.93,585.56
+1701,Samsung Smartphones,Electronics,Smartphones,Samsung,187.53,304.11
+1702,Dell Smartwatches,Electronics,Smartwatches,Dell,190.08,240.01
+1703,Home Depot Storage,Furniture,Storage,Home Depot,250.8,348.55
+1704,Penguin Business,Books,Business,Penguin,189.16,285.94
+1705,Philips Blenders,Home & Kitchen,Blenders,Philips,374.47,514.07
+1706,Kellogg's Snacks,Grocery,Snacks,Kellogg's,205.58,365.31
+1707,General Mills Snacks,Grocery,Snacks,General Mills,414.22,707.6
+1708,Home Depot Tables,Furniture,Tables,Home Depot,24.17,42.79
+1709,Sony Smartphones,Electronics,Smartphones,Sony,231.04,377.98
+1710,Ashley Beds,Furniture,Beds,Ashley,247.04,447.74
+1711,Hamilton Beach Lighting,Home & Kitchen,Lighting,Hamilton Beach,34.2,53.3
+1712,The North Face Camping,Sports,Camping,The North Face,182.58,280.64
+1713,Herman Miller Beds,Furniture,Beds,Herman Miller,167.32,239.19
+1714,IKEA Blenders,Home & Kitchen,Blenders,IKEA,449.09,640.6
+1715,Kellogg's Organic,Grocery,Organic,Kellogg's,387.72,687.89
+1716,The Body Shop Haircare,Beauty,Haircare,The Body Shop,346.0,602.25
+1717,Dell Smartphones,Electronics,Smartphones,Dell,438.94,662.0
+1718,Maybelline Skincare,Beauty,Skincare,Maybelline,63.25,109.62
+1719,Columbia Camping,Sports,Camping,Columbia,429.24,640.12
+1720,Nestlé Beverages,Grocery,Beverages,Nestlé,12.47,22.97
+1721,Sony Smartwatches,Electronics,Smartwatches,Sony,350.8,447.44
+1722,Ashley Tables,Furniture,Tables,Ashley,46.25,73.29
+1723,Hamilton Beach Coffee Makers,Home & Kitchen,Coffee Makers,Hamilton Beach,213.52,370.25
+1724,HarperCollins Fiction,Books,Fiction,HarperCollins,159.43,257.11
+1725,Kellogg's Snacks,Grocery,Snacks,Kellogg's,326.29,483.82
+1726,Nivea Makeup,Beauty,Makeup,Nivea,273.41,378.88
+1727,IKEA Lighting,Home & Kitchen,Lighting,IKEA,109.9,208.3
+1728,Hamilton Beach Coffee Makers,Home & Kitchen,Coffee Makers,Hamilton Beach,316.14,427.92
+1729,Maybelline Makeup,Beauty,Makeup,Maybelline,403.68,723.15
+1730,Maybelline Makeup,Beauty,Makeup,Maybelline,90.32,156.98
+1731,L'Oréal Skincare,Beauty,Skincare,L'Oréal,111.02,155.33
+1732,Kellogg's Snacks,Grocery,Snacks,Kellogg's,248.1,404.31
+1733,Hamilton Beach Coffee Makers,Home & Kitchen,Coffee Makers,Hamilton Beach,421.54,536.25
+1734,Coca-Cola Snacks,Grocery,Snacks,Coca-Cola,95.3,133.57
+1735,Maybelline Skincare,Beauty,Skincare,Maybelline,243.75,362.86
+1736,Puma Jeans,Apparel,Jeans,Puma,293.39,536.63
+1737,Dell Headphones,Electronics,Headphones,Dell,104.85,137.95
+1738,Oxford Fiction,Books,Fiction,Oxford,427.67,693.42
+1739,Herman Miller Office Chairs,Furniture,Office Chairs,Herman Miller,138.74,249.55
+1740,McGraw-Hill Technology,Books,Technology,McGraw-Hill,329.73,560.3
+1741,Levi's Jackets,Apparel,Jackets,Levi's,302.23,483.75
+1742,Maybelline Makeup,Beauty,Makeup,Maybelline,200.3,254.3
+1743,Nivea Perfume,Beauty,Perfume,Nivea,95.61,179.78
+1744,Home Depot Storage,Furniture,Storage,Home Depot,124.28,233.03
+1745,Maybelline Skincare,Beauty,Skincare,Maybelline,274.63,452.82
+1746,Nestlé Beverages,Grocery,Beverages,Nestlé,43.49,64.89
+1747,L'Oréal Perfume,Beauty,Perfume,L'Oréal,270.49,403.89
+1748,Ashley Storage,Furniture,Storage,Ashley,352.48,596.61
+1749,Sony Smartphones,Electronics,Smartphones,Sony,13.16,20.18
+1750,Herman Miller Office Chairs,Furniture,Office Chairs,Herman Miller,293.63,409.63
+1751,Reebok Yoga,Sports,Yoga,Reebok,216.2,392.63
+1752,Home Depot Tables,Furniture,Tables,Home Depot,255.31,378.61
+1753,Adidas T-Shirts,Apparel,T-Shirts,Adidas,241.26,330.62
+1754,IKEA Lighting,Home & Kitchen,Lighting,IKEA,82.65,108.85
+1755,HarperCollins Business,Books,Business,HarperCollins,409.13,628.89
+1756,Maybelline Makeup,Beauty,Makeup,Maybelline,271.68,385.01
+1757,Penguin Technology,Books,Technology,Penguin,96.87,156.53
+1758,Oxford Technology,Books,Technology,Oxford,168.13,295.26
+1759,Penguin Self Help,Books,Self Help,Penguin,215.71,341.64
+1760,L'Oréal Skincare,Beauty,Skincare,L'Oréal,74.13,133.72
+1761,Dell Smartphones,Electronics,Smartphones,Dell,423.49,634.01
+1762,Home Depot Tables,Furniture,Tables,Home Depot,163.11,245.29
+1763,Nestlé Beverages,Grocery,Beverages,Nestlé,83.15,143.38
+1764,The North Face Yoga,Sports,Yoga,The North Face,257.41,421.88
+1765,Levi's Sneakers,Apparel,Sneakers,Levi's,10.25,13.45
+1766,Zara T-Shirts,Apparel,T-Shirts,Zara,12.59,20.23
+1767,IKEA Beds,Furniture,Beds,IKEA,338.52,468.89
+1768,Hamilton Beach Lighting,Home & Kitchen,Lighting,Hamilton Beach,142.46,248.03
+1769,The Body Shop Makeup,Beauty,Makeup,The Body Shop,279.4,463.68
+1770,Reebok Fitness Gear,Sports,Fitness Gear,Reebok,446.34,788.56
+1771,Dell Smartphones,Electronics,Smartphones,Dell,50.75,77.12
+1772,Penguin Fiction,Books,Fiction,Penguin,134.22,233.31
+1773,Nivea Haircare,Beauty,Haircare,Nivea,200.42,325.39
+1774,Reebok Camping,Sports,Camping,Reebok,358.41,608.45
+1775,L'Oréal Makeup,Beauty,Makeup,L'Oréal,336.94,593.4
+1776,Penguin Self Help,Books,Self Help,Penguin,299.36,449.89
+1777,HarperCollins Fiction,Books,Fiction,HarperCollins,203.59,360.2
+1778,Reebok Yoga,Sports,Yoga,Reebok,48.03,76.54
+1779,The Body Shop Makeup,Beauty,Makeup,The Body Shop,116.52,165.65
+1780,HP Smartwatches,Electronics,Smartwatches,HP,148.96,206.95
+1781,Samsung Smartwatches,Electronics,Smartwatches,Samsung,338.13,435.36
+1782,Nivea Skincare,Beauty,Skincare,Nivea,131.95,233.74
+1783,Cuisinart Cookware,Home & Kitchen,Cookware,Cuisinart,139.79,254.23
+1784,Oxford Technology,Books,Technology,Oxford,270.93,369.8
+1785,Nike Jeans,Apparel,Jeans,Nike,311.22,467.69
+1786,L'Oréal Makeup,Beauty,Makeup,L'Oréal,10.26,16.47
+1787,The Body Shop Haircare,Beauty,Haircare,The Body Shop,193.47,278.4
+1788,Ashley Office Chairs,Furniture,Office Chairs,Ashley,267.63,344.73
+1789,Coca-Cola Pantry,Grocery,Pantry,Coca-Cola,203.05,314.47
+1790,Levi's T-Shirts,Apparel,T-Shirts,Levi's,43.83,59.84
+1791,HarperCollins Fiction,Books,Fiction,HarperCollins,329.34,586.39
+1792,Ashley Storage,Furniture,Storage,Ashley,251.65,381.43
+1793,Nike T-Shirts,Apparel,T-Shirts,Nike,356.22,515.36
+1794,HarperCollins Self Help,Books,Self Help,HarperCollins,103.77,138.55
+1795,IKEA Beds,Furniture,Beds,IKEA,52.38,73.08
+1796,Penguin Technology,Books,Technology,Penguin,346.76,439.29
+1797,HarperCollins Business,Books,Business,HarperCollins,357.1,449.06
+1798,Samsung Laptops,Electronics,Laptops,Samsung,386.16,686.18
+1799,Kellogg's Snacks,Grocery,Snacks,Kellogg's,410.76,662.68
+1800,Ashley Office Chairs,Furniture,Office Chairs,Ashley,276.55,484.23
+1801,Levi's Jeans,Apparel,Jeans,Levi's,284.46,489.45
+1802,Sony Headphones,Electronics,Headphones,Sony,61.4,80.54
+1803,Nivea Makeup,Beauty,Makeup,Nivea,44.02,67.42
+1804,General Mills Snacks,Grocery,Snacks,General Mills,11.44,14.39
+1805,Columbia Cycling,Sports,Cycling,Columbia,320.55,557.21
+1806,Oxford Fiction,Books,Fiction,Oxford,413.94,706.3
+1807,Home Depot Office Chairs,Furniture,Office Chairs,Home Depot,433.57,603.96
+1808,Cuisinart Blenders,Home & Kitchen,Blenders,Cuisinart,131.52,194.58
+1809,Hamilton Beach Blenders,Home & Kitchen,Blenders,Hamilton Beach,26.28,33.74
+1810,L'Oréal Makeup,Beauty,Makeup,L'Oréal,421.55,656.05
+1811,Oxford Technology,Books,Technology,Oxford,76.29,117.63
+1812,Dell Smartwatches,Electronics,Smartwatches,Dell,54.95,93.35
+1813,Cuisinart Lighting,Home & Kitchen,Lighting,Cuisinart,326.6,546.17
+1814,HP Smartwatches,Electronics,Smartwatches,HP,448.52,668.69
+1815,Puma Sneakers,Apparel,Sneakers,Puma,224.75,294.57
+1816,Zara T-Shirts,Apparel,T-Shirts,Zara,198.78,355.91
+1817,Nike T-Shirts,Apparel,T-Shirts,Nike,302.91,404.58
+1818,Maybelline Perfume,Beauty,Perfume,Maybelline,34.2,49.96
+1819,Kellogg's Beverages,Grocery,Beverages,Kellogg's,197.7,266.48
+1820,Puma Jackets,Apparel,Jackets,Puma,273.21,440.07
+1821,Zara T-Shirts,Apparel,T-Shirts,Zara,319.12,530.26
+1822,Ashley Office Chairs,Furniture,Office Chairs,Ashley,166.82,245.8
+1823,Adidas T-Shirts,Apparel,T-Shirts,Adidas,341.5,613.9
+1824,IKEA Office Chairs,Furniture,Office Chairs,IKEA,186.99,267.05
+1825,Puma T-Shirts,Apparel,T-Shirts,Puma,120.76,213.45
+1826,IKEA Office Chairs,Furniture,Office Chairs,IKEA,313.77,494.1
+1827,Nike Jackets,Apparel,Jackets,Nike,363.56,584.85
+1828,Nivea Haircare,Beauty,Haircare,Nivea,257.25,365.64
+1829,Oxford Fiction,Books,Fiction,Oxford,13.11,22.18
+1830,Oxford Fiction,Books,Fiction,Oxford,373.84,635.53
+1831,Coca-Cola Organic,Grocery,Organic,Coca-Cola,184.08,301.19
+1832,L'Oréal Haircare,Beauty,Haircare,L'Oréal,223.3,299.69
+1833,The North Face Fitness Gear,Sports,Fitness Gear,The North Face,71.24,117.7
+1834,HP Headphones,Electronics,Headphones,HP,166.72,309.17
+1835,Nestlé Pantry,Grocery,Pantry,Nestlé,147.76,203.0
+1836,Reebok Yoga,Sports,Yoga,Reebok,340.72,559.85
+1837,Penguin Self Help,Books,Self Help,Penguin,50.31,93.57
+1838,Columbia Yoga,Sports,Yoga,Columbia,239.8,397.95
+1839,Puma Sneakers,Apparel,Sneakers,Puma,305.15,455.88
+1840,HarperCollins Fiction,Books,Fiction,HarperCollins,435.01,815.75
+1841,Herman Miller Tables,Furniture,Tables,Herman Miller,431.13,562.68
+1842,Home Depot Beds,Furniture,Beds,Home Depot,347.78,556.83
+1843,Home Depot Office Chairs,Furniture,Office Chairs,Home Depot,144.33,229.39
+1844,Reebok Yoga,Sports,Yoga,Reebok,221.54,283.55
+1845,Herman Miller Storage,Furniture,Storage,Herman Miller,77.57,122.05
+1846,Kellogg's Organic,Grocery,Organic,Kellogg's,77.9,142.79
+1847,Nestlé Beverages,Grocery,Beverages,Nestlé,46.34,86.17
+1848,McGraw-Hill Self Help,Books,Self Help,McGraw-Hill,87.26,120.59
+1849,IKEA Cookware,Home & Kitchen,Cookware,IKEA,375.36,469.37
+1850,Oxford Technology,Books,Technology,Oxford,396.33,612.01
+1851,Nike Jackets,Apparel,Jackets,Nike,158.05,212.99
+1852,McGraw-Hill Self Help,Books,Self Help,McGraw-Hill,96.05,125.54
+1853,Puma Jackets,Apparel,Jackets,Puma,414.0,521.98
+1854,Maybelline Haircare,Beauty,Haircare,Maybelline,115.05,153.3
+1855,Zara T-Shirts,Apparel,T-Shirts,Zara,45.66,61.43
+1856,Columbia Camping,Sports,Camping,Columbia,328.69,580.25
+1857,The North Face Fitness Gear,Sports,Fitness Gear,The North Face,389.06,690.52
+1858,Coca-Cola Beverages,Grocery,Beverages,Coca-Cola,315.04,557.69
+1859,Nivea Makeup,Beauty,Makeup,Nivea,269.55,432.25
+1860,Columbia Fitness Gear,Sports,Fitness Gear,Columbia,50.73,67.2
+1861,Philips Coffee Makers,Home & Kitchen,Coffee Makers,Philips,103.92,171.96
+1862,Nike T-Shirts,Apparel,T-Shirts,Nike,432.37,766.42
+1863,Ashley Tables,Furniture,Tables,Ashley,79.88,121.05
+1864,Nestlé Pantry,Grocery,Pantry,Nestlé,308.24,457.75
+1865,Coca-Cola Pantry,Grocery,Pantry,Coca-Cola,351.13,637.69
+1866,Cuisinart Lighting,Home & Kitchen,Lighting,Cuisinart,347.12,501.7
+1867,IKEA Coffee Makers,Home & Kitchen,Coffee Makers,IKEA,372.19,501.31
+1868,Columbia Camping,Sports,Camping,Columbia,64.69,94.4
+1869,Penguin Fiction,Books,Fiction,Penguin,405.37,762.3
+1870,Hamilton Beach Blenders,Home & Kitchen,Blenders,Hamilton Beach,28.36,40.05
+1871,HarperCollins Technology,Books,Technology,HarperCollins,252.88,402.77
+1872,Kellogg's Beverages,Grocery,Beverages,Kellogg's,444.26,682.78
+1873,General Mills Pantry,Grocery,Pantry,General Mills,412.47,705.56
+1874,Hamilton Beach Lighting,Home & Kitchen,Lighting,Hamilton Beach,149.86,255.15
+1875,Nestlé Snacks,Grocery,Snacks,Nestlé,32.58,50.73
+1876,Maybelline Skincare,Beauty,Skincare,Maybelline,324.82,488.37
+1877,Penguin Self Help,Books,Self Help,Penguin,172.17,299.15
+1878,Cuisinart Lighting,Home & Kitchen,Lighting,Cuisinart,50.11,83.97
+1879,Kellogg's Organic,Grocery,Organic,Kellogg's,121.56,227.38
+1880,L'Oréal Skincare,Beauty,Skincare,L'Oréal,14.73,22.12
+1881,The North Face Camping,Sports,Camping,The North Face,70.91,124.98
+1882,Ashley Storage,Furniture,Storage,Ashley,320.86,466.12
+1883,L'Oréal Perfume,Beauty,Perfume,L'Oréal,271.06,446.71
+1884,Kellogg's Snacks,Grocery,Snacks,Kellogg's,310.12,460.71
+1885,The Body Shop Perfume,Beauty,Perfume,The Body Shop,355.19,659.35
+1886,IKEA Lighting,Home & Kitchen,Lighting,IKEA,20.59,26.07
+1887,Sony Smartphones,Electronics,Smartphones,Sony,108.02,156.2
+1888,Coca-Cola Organic,Grocery,Organic,Coca-Cola,367.67,630.93
+1889,Levi's T-Shirts,Apparel,T-Shirts,Levi's,234.19,300.91
+1890,Hamilton Beach Blenders,Home & Kitchen,Blenders,Hamilton Beach,261.13,352.46
+1891,Reebok Cycling,Sports,Cycling,Reebok,201.2,371.6
+1892,Hamilton Beach Lighting,Home & Kitchen,Lighting,Hamilton Beach,265.85,340.09
+1893,L'Oréal Perfume,Beauty,Perfume,L'Oréal,78.8,108.04
+1894,Penguin Technology,Books,Technology,Penguin,418.79,642.98
+1895,Columbia Yoga,Sports,Yoga,Columbia,311.11,587.18
+1896,Nivea Makeup,Beauty,Makeup,Nivea,144.87,225.5
+1897,Kellogg's Organic,Grocery,Organic,Kellogg's,210.9,293.95
+1898,Ashley Beds,Furniture,Beds,Ashley,185.78,232.68
+1899,Nestlé Pantry,Grocery,Pantry,Nestlé,79.63,150.91
+1900,Cuisinart Blenders,Home & Kitchen,Blenders,Cuisinart,356.05,594.34
+1901,Cuisinart Blenders,Home & Kitchen,Blenders,Cuisinart,387.55,611.26
+1902,Hamilton Beach Lighting,Home & Kitchen,Lighting,Hamilton Beach,345.05,461.29
+1903,Columbia Cycling,Sports,Cycling,Columbia,95.32,119.84
+1904,Reebok Camping,Sports,Camping,Reebok,259.9,436.75
+1905,Dell Smartwatches,Electronics,Smartwatches,Dell,299.78,452.1
+1906,Columbia Camping,Sports,Camping,Columbia,49.77,68.76
+1907,The North Face Cycling,Sports,Cycling,The North Face,238.3,410.48
+1908,Zara T-Shirts,Apparel,T-Shirts,Zara,298.76,564.04
+1909,IKEA Storage,Furniture,Storage,IKEA,76.08,108.03
+1910,Levi's T-Shirts,Apparel,T-Shirts,Levi's,339.22,527.15
+1911,Nike Sneakers,Apparel,Sneakers,Nike,143.66,245.9
+1912,The Body Shop Makeup,Beauty,Makeup,The Body Shop,284.66,453.71
+1913,Puma Sneakers,Apparel,Sneakers,Puma,264.09,489.02
+1914,HarperCollins Technology,Books,Technology,HarperCollins,40.38,56.95
+1915,Maybelline Skincare,Beauty,Skincare,Maybelline,345.27,523.63
+1916,Herman Miller Storage,Furniture,Storage,Herman Miller,86.35,130.37
+1917,Herman Miller Beds,Furniture,Beds,Herman Miller,223.75,362.29
+1918,Penguin Business,Books,Business,Penguin,100.21,175.78
+1919,Puma Sneakers,Apparel,Sneakers,Puma,449.3,582.94
+1920,Penguin Self Help,Books,Self Help,Penguin,432.29,723.67
+1921,Reebok Cycling,Sports,Cycling,Reebok,355.69,642.28
+1922,L'Oréal Perfume,Beauty,Perfume,L'Oréal,308.37,483.68
+1923,Ashley Office Chairs,Furniture,Office Chairs,Ashley,390.72,496.82
+1924,Adidas T-Shirts,Apparel,T-Shirts,Adidas,277.53,407.22
+1925,Sony Headphones,Electronics,Headphones,Sony,89.08,122.86
+1926,Columbia Yoga,Sports,Yoga,Columbia,343.1,487.2
+1927,Apple Laptops,Electronics,Laptops,Apple,389.89,620.3
+1928,Herman Miller Office Chairs,Furniture,Office Chairs,Herman Miller,351.58,646.85
+1929,Under Armour Yoga,Sports,Yoga,Under Armour,145.84,241.91
+1930,Levi's Jackets,Apparel,Jackets,Levi's,107.08,179.89
+1931,Dell Smartwatches,Electronics,Smartwatches,Dell,278.99,452.52
+1932,General Mills Beverages,Grocery,Beverages,General Mills,207.82,391.86
+1933,IKEA Office Chairs,Furniture,Office Chairs,IKEA,362.03,631.77
+1934,General Mills Beverages,Grocery,Beverages,General Mills,143.05,241.54
+1935,HP Headphones,Electronics,Headphones,HP,360.91,584.29
+1936,Coca-Cola Beverages,Grocery,Beverages,Coca-Cola,410.74,679.07
+1937,Coca-Cola Snacks,Grocery,Snacks,Coca-Cola,167.97,284.43
+1938,Nivea Perfume,Beauty,Perfume,Nivea,214.37,284.48
+1939,Penguin Technology,Books,Technology,Penguin,376.42,584.68
+1940,Nestlé Beverages,Grocery,Beverages,Nestlé,330.73,596.15
+1941,HP Smartwatches,Electronics,Smartwatches,HP,158.43,250.39
+1942,IKEA Office Chairs,Furniture,Office Chairs,IKEA,418.13,665.01
+1943,Coca-Cola Beverages,Grocery,Beverages,Coca-Cola,229.42,433.86
+1944,Nestlé Organic,Grocery,Organic,Nestlé,427.41,788.69
+1945,Ashley Storage,Furniture,Storage,Ashley,398.6,511.48
+1946,Home Depot Tables,Furniture,Tables,Home Depot,224.58,403.3
+1947,Herman Miller Storage,Furniture,Storage,Herman Miller,365.35,646.31
+1948,Oxford Business,Books,Business,Oxford,178.17,252.74
+1949,Under Armour Yoga,Sports,Yoga,Under Armour,162.2,291.52
+1950,Nivea Haircare,Beauty,Haircare,Nivea,408.95,740.73
+1951,Sony Smartphones,Electronics,Smartphones,Sony,18.39,27.35
+1952,Nestlé Pantry,Grocery,Pantry,Nestlé,273.43,342.78
+1953,The North Face Yoga,Sports,Yoga,The North Face,396.29,660.65
+1954,Under Armour Camping,Sports,Camping,Under Armour,112.76,199.93
+1955,Penguin Technology,Books,Technology,Penguin,349.6,546.54
+1956,Samsung Headphones,Electronics,Headphones,Samsung,243.19,335.4
+1957,HarperCollins Business,Books,Business,HarperCollins,90.45,148.76
+1958,Nivea Makeup,Beauty,Makeup,Nivea,141.9,245.66
+1959,Apple Headphones,Electronics,Headphones,Apple,217.83,337.22
+1960,Apple Headphones,Electronics,Headphones,Apple,163.47,281.02
+1961,Home Depot Tables,Furniture,Tables,Home Depot,366.37,626.21
+1962,Apple Headphones,Electronics,Headphones,Apple,28.28,48.92
+1963,Hamilton Beach Lighting,Home & Kitchen,Lighting,Hamilton Beach,236.3,428.9
+1964,Nestlé Pantry,Grocery,Pantry,Nestlé,97.32,140.08
+1965,Ashley Beds,Furniture,Beds,Ashley,294.29,418.84
+1966,IKEA Beds,Furniture,Beds,IKEA,117.46,211.78
+1967,Cuisinart Lighting,Home & Kitchen,Lighting,Cuisinart,371.43,601.99
+1968,Kellogg's Organic,Grocery,Organic,Kellogg's,156.37,210.37
+1969,Apple Headphones,Electronics,Headphones,Apple,31.59,41.31
+1970,IKEA Lighting,Home & Kitchen,Lighting,IKEA,27.85,49.37
+1971,Nike Jackets,Apparel,Jackets,Nike,181.15,341.45
+1972,Reebok Yoga,Sports,Yoga,Reebok,258.08,401.33
+1973,L'Oréal Perfume,Beauty,Perfume,L'Oréal,196.79,279.7
+1974,Nivea Haircare,Beauty,Haircare,Nivea,389.1,580.26
+1975,Coca-Cola Beverages,Grocery,Beverages,Coca-Cola,18.13,32.19
+1976,Oxford Self Help,Books,Self Help,Oxford,22.01,38.39
+1977,HP Smartwatches,Electronics,Smartwatches,HP,215.9,330.6
+1978,General Mills Snacks,Grocery,Snacks,General Mills,45.66,82.19
+1979,Zara Jeans,Apparel,Jeans,Zara,88.59,161.59
+1980,Home Depot Office Chairs,Furniture,Office Chairs,Home Depot,259.93,346.43
+1981,Coca-Cola Pantry,Grocery,Pantry,Coca-Cola,168.85,281.81
+1982,Columbia Fitness Gear,Sports,Fitness Gear,Columbia,409.88,578.55
+1983,IKEA Beds,Furniture,Beds,IKEA,155.83,265.02
+1984,HP Smartwatches,Electronics,Smartwatches,HP,37.23,47.62
+1985,IKEA Storage,Furniture,Storage,IKEA,399.81,712.52
+1986,Reebok Fitness Gear,Sports,Fitness Gear,Reebok,23.83,36.84
+1987,Nivea Haircare,Beauty,Haircare,Nivea,242.66,345.74
+1988,Maybelline Skincare,Beauty,Skincare,Maybelline,120.4,216.35
+1989,HarperCollins Business,Books,Business,HarperCollins,199.32,361.36
+1990,The North Face Fitness Gear,Sports,Fitness Gear,The North Face,395.92,654.5
+1991,Kellogg's Beverages,Grocery,Beverages,Kellogg's,279.54,383.79
+1992,General Mills Beverages,Grocery,Beverages,General Mills,363.19,514.5
+1993,Levi's Sneakers,Apparel,Sneakers,Levi's,336.94,492.49
+1994,The North Face Camping,Sports,Camping,The North Face,400.83,644.55
+1995,Penguin Self Help,Books,Self Help,Penguin,96.36,132.11
+1996,Sony Smartwatches,Electronics,Smartwatches,Sony,200.59,360.88
+1997,Oxford Self Help,Books,Self Help,Oxford,281.74,495.24
+1998,Adidas Jackets,Apparel,Jackets,Adidas,99.37,183.12
+1999,HP Smartphones,Electronics,Smartphones,HP,426.83,716.2
+2000,Home Depot Beds,Furniture,Beds,Home Depot,104.77,196.3
